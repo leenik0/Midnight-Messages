@@ -1,6 +1,8 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.UI;
+using UnityEngine.UIElements;
 public class DialogueSelector : MonoBehaviour
 {
     // Implements the Singleton Pattern
@@ -58,10 +60,15 @@ public class DialogueSelector : MonoBehaviour
         StopAllCoroutines();
         for (int i = 0; i < 3 && i < choices.Count; ++i)
         {
-            SentMessage optionChild = options[i].transform.GetChild(0).GetComponent<SentMessage>();
-            
-            StartCoroutine(SetProperties(optionChild, choices[i], false));
-            
+            SentMessage optionChild = Instantiate(optionPrefab, options[i].transform);
+
+            //optionChild.transform.position = new Vector3(0, transform.position.y, optionChild.transform.position.z); // set position to be centerd on the phone, just a bit above the circle
+            optionChild.transform.SetAsFirstSibling();
+            optionChild.gameObject.SetActive(false);
+            optionChild.SetMessageProperties(choices[i], false);
+
+            //StartCoroutine(SetProperties(optionChild, choices[i], false));
+
             options[i].SetActive(true); // make the icon visible
         }
 
@@ -75,6 +82,8 @@ public class DialogueSelector : MonoBehaviour
     {
         foreach(GameObject option in options)
         {
+            if(option.transform.childCount > 0)
+                Destroy(option.transform.GetChild(0).gameObject);
             option.SetActive(false);
         }
     }

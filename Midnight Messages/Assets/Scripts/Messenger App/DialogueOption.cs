@@ -14,11 +14,18 @@ public class DialogueOption : MonoBehaviour
         {
             sentMessage = GetComponentInChildren<SentMessage>(true);
         }
+
+        //transform.position = new Vector3(0, 0, transform.position.z);
     }
 
     public void Click()
     {
-        if(sentMessage == null)
+        if (sentMessage == null)
+        {
+            sentMessage = GetComponentInChildren<SentMessage>(true);
+        }
+
+        if (sentMessage == null)
         {
             Debug.LogWarning("SentMessage does not exist in debug option...");
             return;

@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.UI;
 
 // a class that manages adding messages to the viewport and the dialogue selection bar
 public class MessageManager : MonoBehaviour
@@ -40,7 +41,8 @@ public class MessageManager : MonoBehaviour
 
 
     [Header("Message Options")]
-    public SentMessage messagePrefab;
+    public SentMessage playerMessagePrefab;
+    public SentMessage partnerMessagePrefab;
     public Color playerMessageColor = Color.lightBlue;
     public Color partnerMessageColor = Color.lightGray;
 
@@ -64,21 +66,38 @@ public class MessageManager : MonoBehaviour
 
         //TODO: add an animation for the typing partner messages
 
-
-        SentMessage sentMessage = Instantiate(messagePrefab, scrollContent.transform);
-        sentMessage.SetMessageProperties(message, align);
-        if (message.GetType() == typeof(PlayerMessage))
+        if(message.messageBody.Contains("(FAILURE)"))
         {
-            relationshipBehavior.alterStatusValue((message as PlayerMessage).relationshipDeltaRegular);
-            Debug.Log("Relationship status: " + relationshipBehavior.getStatus());
-        } else
-        {
-            Debug.Log("not a playermessage IDIOT");
+            message.SetMessageBody("Message Failed to Send");
         }
+
+        SentMessage sentMessage;
+        switch (message)
+        {
+            case PlayerMessage:
+                sentMessage = Instantiate(playerMessagePrefab, scrollContent.transform);
+                relationshipBehavior.alterStatusValue((message as PlayerMessage).relationshipDeltaRegular);
+                Debug.Log("Relationship status: " + relationshipBehavior.getStatus());
+                break;
+            case PartnerMessage:
+                sentMessage = Instantiate(partnerMessagePrefab, scrollContent.transform);
+                break;
+
+            default:
+                Debug.Log("Invalid Message...");
+                return;
+        
+        }
+
+        
+        LayoutRebuilder.ForceRebuildLayoutImmediate((RectTransform)scrollContent.transform);
+
+        sentMessage.SetMessageProperties(message, align);
 
         if (bufferBottom)
         {
             bufferBottom.transform.SetAsLastSibling();
+            LayoutRebuilder.ForceRebuildLayoutImmediate((RectTransform)scrollContent.transform);
         }
 
     }

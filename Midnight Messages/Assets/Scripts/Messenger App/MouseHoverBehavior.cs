@@ -1,4 +1,5 @@
 
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.EventSystems;
 
@@ -10,10 +11,10 @@ public class MouseHoverBehavior : MonoBehaviour, IPointerEnterHandler, IPointerE
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        if(!item)
-        {
-            item = transform.GetChild(0).gameObject;
-        }
+        //if(!item)
+        //{
+        //    item = transform.GetChild(0).gameObject;
+        //}
     }
 
     // Update is called once per frame
@@ -24,10 +25,29 @@ public class MouseHoverBehavior : MonoBehaviour, IPointerEnterHandler, IPointerE
 
     public void OnPointerEnter(PointerEventData data)
     {
-        item.SetActive(true);
+        if (!item || item.IsDestroyed())
+        {
+            item = transform.GetChild(0).gameObject;
+        }
+
+        if (item)
+        {
+            item.transform.position = new Vector3(0, 0f, item.transform.position.z);
+            item.SetActive(true);
+        }
+        else
+            Debug.Log("Popup doesn't exist");
     }
     public void OnPointerExit(PointerEventData data)
     {
-        item.SetActive(false);
+        if (!item || item.IsDestroyed())
+        {
+            item = transform.GetChild(0).gameObject;
+        }
+
+        if (item)
+            item.SetActive(false);
+        else
+            Debug.Log("Popup doesn't exist");
     }
 }

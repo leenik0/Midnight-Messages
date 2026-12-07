@@ -71,29 +71,8 @@ public class SentMessage : MonoBehaviour
             textComp.rectTransform.sizeDelta = new Vector2((textComp.textBounds.size.x), textComp.rectTransform.rect.height);
             //imageRectTransform.sizeDelta = new Vector2((textComp.text.Length + 2) / imageRectTransform.rect.width, imageRectTransform.rect.height);
         }
-        //    //    imageRectTransform.offsetMin= new Vector2(imageRectTransform.offsetMin.x, 0);
-        //    //    imageRectTransform.offsetMax= new Vector2(imageRectTransform.offsetMax.x, 0);
-
-        //    //((RectTransform)textComp.transform).sizeDelta = new Vector2(0.5975f / 0.65f * imageRectTransform.rect.width, imageRectTransform.rect.height);
-        //}
 
         ((RectTransform)transform).sizeDelta = new Vector2(0.1f, imageRectTransform.rect.height);
-
-        //if (align && vertLayGroup)
-        //{
-        //    if (rightAligned)
-        //    {
-        //        vertLayGroup.childAlignment = TextAnchor.MiddleRight;
-        //        imageRectTransform.position = new Vector3(4, imageRectTransform.position.y, imageRectTransform.position.z);
-        //    }
-        //    else
-        //    {
-        //        imageRectTransform.position = new Vector3(-0.95f, imageRectTransform.position.y, imageRectTransform.position.z);
-        //        vertLayGroup.childAlignment = TextAnchor.MiddleLeft;
-        //    }
-        //    //Canvas.ForceUpdateCanvases();
-        //    //LayoutRebuilder.ForceRebuildLayoutImmediate((RectTransform)vertLayGroup.transform);
-        //}
 
 
 

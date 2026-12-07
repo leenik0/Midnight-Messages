@@ -1,0 +1,280 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78b3fd9154634ebdb8c8a48960b9a16a, type: 3}
+  m_Name: Night 2 - Partner
+  m_EditorClassIdentifier: Runtime::Subtegral.DialogueSystem.DataContainers.DialogueContainer
+  NodeLinks:
+  - BaseNodeGUID: a27025ca-654f-4703-95cd-267ef2cc3bfa
+    PortName: Next
+    TargetNodeGUID: 92d44dba-86e4-40ea-b9b5-a749bacd6e11
+  - BaseNodeGUID: 92d44dba-86e4-40ea-b9b5-a749bacd6e11
+    PortName: Option 2
+    TargetNodeGUID: 7cc45868-7378-4b51-9efc-ff30ece48f7e
+  - BaseNodeGUID: 92d44dba-86e4-40ea-b9b5-a749bacd6e11
+    PortName: Option 1
+    TargetNodeGUID: 2505d8c2-f1cb-43fe-8092-f44ad9eba3c3
+  - BaseNodeGUID: 79bae313-c60e-4975-ad91-ab276704e8cc
+    PortName: Option 1
+    TargetNodeGUID: c0ffad09-dd4d-4f84-82d0-aef2b7a7fb8c
+  - BaseNodeGUID: 5500a973-abdc-45f5-a6cd-8ebfe27ba7bb
+    PortName: Option 1
+    TargetNodeGUID: 79bae313-c60e-4975-ad91-ab276704e8cc
+  - BaseNodeGUID: 2505d8c2-f1cb-43fe-8092-f44ad9eba3c3
+    PortName: Option 1
+    TargetNodeGUID: 5500a973-abdc-45f5-a6cd-8ebfe27ba7bb
+  - BaseNodeGUID: 7cc45868-7378-4b51-9efc-ff30ece48f7e
+    PortName: Option 1
+    TargetNodeGUID: 844e34dd-e19c-4f1f-b73c-701e1d16ae9a
+  - BaseNodeGUID: 844e34dd-e19c-4f1f-b73c-701e1d16ae9a
+    PortName: Option 1
+    TargetNodeGUID: 546c17d6-2b11-4885-b7fb-92241afb0e6a
+  - BaseNodeGUID: 546c17d6-2b11-4885-b7fb-92241afb0e6a
+    PortName: Option 1
+    TargetNodeGUID: 5f95fefa-316b-45fe-8a7a-22574923982c
+  - BaseNodeGUID: c0ffad09-dd4d-4f84-82d0-aef2b7a7fb8c
+    PortName: Option 1
+    TargetNodeGUID: 4b2a0925-bb85-4293-a295-7f8036c5d95e
+  - BaseNodeGUID: 5f95fefa-316b-45fe-8a7a-22574923982c
+    PortName: Option 1
+    TargetNodeGUID: 4b2a0925-bb85-4293-a295-7f8036c5d95e
+  - BaseNodeGUID: c0ffad09-dd4d-4f84-82d0-aef2b7a7fb8c
+    PortName: Option 2
+    TargetNodeGUID: 513d4fcd-81f6-4540-8915-00e6d3137629
+  - BaseNodeGUID: 5f95fefa-316b-45fe-8a7a-22574923982c
+    PortName: Option 2
+    TargetNodeGUID: 513d4fcd-81f6-4540-8915-00e6d3137629
+  - BaseNodeGUID: 4b2a0925-bb85-4293-a295-7f8036c5d95e
+    PortName: Option 1
+    TargetNodeGUID: b1bcb339-3cb8-4cbe-94a0-1f0e18f718b7
+  - BaseNodeGUID: b1bcb339-3cb8-4cbe-94a0-1f0e18f718b7
+    PortName: Option 1
+    TargetNodeGUID: ad814aa5-8e47-4144-92ba-b2362a04b437
+  - BaseNodeGUID: ad814aa5-8e47-4144-92ba-b2362a04b437
+    PortName: Option 1
+    TargetNodeGUID: bfac2976-c972-4a74-a210-f12da6fab5a3
+  - BaseNodeGUID: 513d4fcd-81f6-4540-8915-00e6d3137629
+    PortName: Option 1
+    TargetNodeGUID: 03d192f9-7501-45ed-ab29-2960289a7f45
+  - BaseNodeGUID: 49f993d5-b08e-4935-b4d7-2e8c8c154b0c
+    PortName: Option 1
+    TargetNodeGUID: 56282bec-57c1-48a1-9cc7-5ae9d52b78a6
+  - BaseNodeGUID: 03d192f9-7501-45ed-ab29-2960289a7f45
+    PortName: Option 1
+    TargetNodeGUID: 49f993d5-b08e-4935-b4d7-2e8c8c154b0c
+  - BaseNodeGUID: bfac2976-c972-4a74-a210-f12da6fab5a3
+    PortName: Option 1
+    TargetNodeGUID: d969b5cf-5b3c-432a-adea-cc3ee81c0581
+  - BaseNodeGUID: 56282bec-57c1-48a1-9cc7-5ae9d52b78a6
+    PortName: Option 1
+    TargetNodeGUID: d969b5cf-5b3c-432a-adea-cc3ee81c0581
+  - BaseNodeGUID: 56282bec-57c1-48a1-9cc7-5ae9d52b78a6
+    PortName: Option 3
+    TargetNodeGUID: ddb95531-66b6-49ec-a103-aac9bdfc85da
+  - BaseNodeGUID: bfac2976-c972-4a74-a210-f12da6fab5a3
+    PortName: Option 3
+    TargetNodeGUID: ddb95531-66b6-49ec-a103-aac9bdfc85da
+  - BaseNodeGUID: bfac2976-c972-4a74-a210-f12da6fab5a3
+    PortName: Option 2
+    TargetNodeGUID: 17301050-a3f2-4d78-a52c-a0f00dff9b24
+  - BaseNodeGUID: 56282bec-57c1-48a1-9cc7-5ae9d52b78a6
+    PortName: Option 2
+    TargetNodeGUID: 17301050-a3f2-4d78-a52c-a0f00dff9b24
+  - BaseNodeGUID: d969b5cf-5b3c-432a-adea-cc3ee81c0581
+    PortName: Option 1
+    TargetNodeGUID: 01b50f15-1f17-43c5-9c93-0265d14353c8
+  - BaseNodeGUID: 01b50f15-1f17-43c5-9c93-0265d14353c8
+    PortName: Option 1
+    TargetNodeGUID: 65a448b2-3515-48f5-b120-6d989d2f4a62
+  - BaseNodeGUID: 65a448b2-3515-48f5-b120-6d989d2f4a62
+    PortName: Option 1
+    TargetNodeGUID: 7043db48-d5b3-4383-850b-0ee278152a34
+  - BaseNodeGUID: 7043db48-d5b3-4383-850b-0ee278152a34
+    PortName: Option 1
+    TargetNodeGUID: 3cdd02aa-34b3-43c2-b69b-8498040fd008
+  - BaseNodeGUID: 17301050-a3f2-4d78-a52c-a0f00dff9b24
+    PortName: Option 1
+    TargetNodeGUID: 01b50f15-1f17-43c5-9c93-0265d14353c8
+  - BaseNodeGUID: 03feee72-0c38-4aef-b7bf-849ef981c0f1
+    PortName: Option 1
+    TargetNodeGUID: 01b50f15-1f17-43c5-9c93-0265d14353c8
+  - BaseNodeGUID: ddb95531-66b6-49ec-a103-aac9bdfc85da
+    PortName: Option 1
+    TargetNodeGUID: 03feee72-0c38-4aef-b7bf-849ef981c0f1
+  - BaseNodeGUID: 3cdd02aa-34b3-43c2-b69b-8498040fd008
+    PortName: Option 1
+    TargetNodeGUID: 17b40735-e5ef-4bf2-81b4-25a1c48fab6b
+  - BaseNodeGUID: 3cdd02aa-34b3-43c2-b69b-8498040fd008
+    PortName: Option 2
+    TargetNodeGUID: 0f06cab9-5d4d-4c6b-9123-09405b87b1f1
+  - BaseNodeGUID: 65893fd9-8999-4d1a-b991-c586f1664086
+    PortName: Option 1
+    TargetNodeGUID: 823da765-ba34-4d33-99a5-2f3212630de0
+  - BaseNodeGUID: 7cbdd25e-9688-4c2d-9928-0ef4291bf606
+    PortName: Option 1
+    TargetNodeGUID: 65893fd9-8999-4d1a-b991-c586f1664086
+  - BaseNodeGUID: 17b40735-e5ef-4bf2-81b4-25a1c48fab6b
+    PortName: Option 1
+    TargetNodeGUID: 7cbdd25e-9688-4c2d-9928-0ef4291bf606
+  - BaseNodeGUID: 296d6268-867d-4f35-a9ba-53f61df2c243
+    PortName: Option 1
+    TargetNodeGUID: d96fa269-c4b5-474c-8229-9cbbb19997a0
+  - BaseNodeGUID: 823da765-ba34-4d33-99a5-2f3212630de0
+    PortName: Option 1
+    TargetNodeGUID: d2d2128d-e942-40ef-be1d-d18565769f4b
+  - BaseNodeGUID: d96fa269-c4b5-474c-8229-9cbbb19997a0
+    PortName: Option 1
+    TargetNodeGUID: d2d2128d-e942-40ef-be1d-d18565769f4b
+  - BaseNodeGUID: d2d2128d-e942-40ef-be1d-d18565769f4b
+    PortName: Option 1
+    TargetNodeGUID: daffae4d-5ec0-48ba-ab0e-e2d9621c9400
+  - BaseNodeGUID: daffae4d-5ec0-48ba-ab0e-e2d9621c9400
+    PortName: Option 1
+    TargetNodeGUID: df47bffa-908a-4798-b95a-c45975f05cae
+  - BaseNodeGUID: daffae4d-5ec0-48ba-ab0e-e2d9621c9400
+    PortName: Option 3
+    TargetNodeGUID: 1ba92a9b-4a1f-4de4-88e2-fe071589c775
+  - BaseNodeGUID: daffae4d-5ec0-48ba-ab0e-e2d9621c9400
+    PortName: Option 2
+    TargetNodeGUID: 8b72f229-ca7e-4ff4-8c88-d7ef44183378
+  DialogueNodeData:
+  - NodeGUID: 92d44dba-86e4-40ea-b9b5-a749bacd6e11
+    DialogueText: 'P: Hey, honey, how has your night been? '
+    Position: {x: 226.28572, y: 200}
+  - NodeGUID: 7cc45868-7378-4b51-9efc-ff30ece48f7e
+    DialogueText: 'Y: [-1] I''m beat. Honestly ready to terminate this day from my
+      mind and fall into a slumber.'
+    Position: {x: 712, y: 297.7143}
+  - NodeGUID: 2505d8c2-f1cb-43fe-8092-f44ad9eba3c3
+    DialogueText: 'Y: [+1] I''m chilling. I''m actually heading to bed right now.
+      After a day of going out and playing a bit of Call of Deity, I''m beat. Tell
+      me about your night! '
+    Position: {x: 712, y: 151.42857}
+  - NodeGUID: c0ffad09-dd4d-4f84-82d0-aef2b7a7fb8c
+    DialogueText: 'P: You should absolutely watch it when you get the chance '
+    Position: {x: 3379.4285, y: 151.42857}
+  - NodeGUID: 5f95fefa-316b-45fe-8a7a-22574923982c
+    DialogueText: 'P: You should absolutely watch it when you get the chance'
+    Position: {x: 3379.4285, y: 297.7143}
+  - NodeGUID: 844e34dd-e19c-4f1f-b73c-701e1d16ae9a
+    DialogueText: 'P: Well, too bad, you''re stuck with me till I say it''s time
+      to sleep.'
+    Position: {x: 1821.1428, y: 297.7143}
+  - NodeGUID: 546c17d6-2b11-4885-b7fb-92241afb0e6a
+    DialogueText: 'P: And to stop the meandering before you forget. My night has
+      been calm; I had just finished this wonderful film on FlixnetON called ''Feat
+      of Clay''.'
+    Position: {x: 2353.1428, y: 297.7143}
+  - NodeGUID: 5500a973-abdc-45f5-a6cd-8ebfe27ba7bb
+    DialogueText: 'P: Ooh, that''s fun. Now you can spend the rest of the night talking
+      to me.'
+    Position: {x: 1821.1428, y: 151.42857}
+  - NodeGUID: 79bae313-c60e-4975-ad91-ab276704e8cc
+    DialogueText: 'P: And how considerate, you remembered! My night has been calm;
+      I had just finished this wonderful 10 film on FlixnetON called ''Feat of Clay''. '
+    Position: {x: 2414.8572, y: 151.42857}
+  - NodeGUID: 4b2a0925-bb85-4293-a295-7f8036c5d95e
+    DialogueText: 'Y: [+1] Seems like it. Oh, that''s the newest movie on FlixnetON,
+      isn''t it? I''ve heard it''s good. I plan on watching it soon. You know me,
+      the horror aficionado.'
+    Position: {x: 4088.5715, y: 151.42857}
+  - NodeGUID: 513d4fcd-81f6-4540-8915-00e6d3137629
+    DialogueText: 'Y: Seems so. Oh, that movie, what''s it about? I''ll probably
+      watch it if you think it''s good //  [-1] Seems, unfortunately, so. Oh, and
+      that movie? I''ve heard it''s shit. You have no taste in horror whatsoever.'
+    Position: {x: 4088.5715, y: 321.7143}
+  - NodeGUID: 03d192f9-7501-45ed-ab29-2960289a7f45
+    DialogueText: 'P: I guess I''ll just never recommend a movie again.'
+    Position: {x: 5620, y: 321.7143}
+  - NodeGUID: b1bcb339-3cb8-4cbe-94a0-1f0e18f718b7
+    DialogueText: 'P: YESSSSS. And you''ve got to tell me what you think of it after!'
+    Position: {x: 5620, y: 151.42857}
+  - NodeGUID: bfac2976-c972-4a74-a210-f12da6fab5a3
+    DialogueText: 'P: Oh, 11 and I wanted to propose a question I''ve been meaning
+      to ask.'
+    Position: {x: 6581.143, y: 151.42857}
+  - NodeGUID: ad814aa5-8e47-4144-92ba-b2362a04b437
+    DialogueText: 'P: Everyone I know is absolutely mortified.'
+    Position: {x: 6160.5713, y: 151.42857}
+  - NodeGUID: 49f993d5-b08e-4935-b4d7-2e8c8c154b0c
+    DialogueText: 'P: The one time your partner actually enjoys your shitty horror
+      genre.'
+    Position: {x: 6074.2856, y: 321.7143}
+  - NodeGUID: 56282bec-57c1-48a1-9cc7-5ae9d52b78a6
+    DialogueText: 'P: Moving on, I wanted to propose a question I''ve been meaning
+      to ask.'
+    Position: {x: 6632.5713, y: 321.7143}
+  - NodeGUID: d969b5cf-5b3c-432a-adea-cc3ee81c0581
+    DialogueText: 'Y: [+1] Yea, of course, what''s your question?'
+    Position: {x: 7381.143, y: 102.85714}
+  - NodeGUID: 17301050-a3f2-4d78-a52c-a0f00dff9b24
+    DialogueText: 'Y: Sure, let''s hear it '
+    Position: {x: 7381.143, y: 297.14285}
+  - NodeGUID: 01b50f15-1f17-43c5-9c93-0265d14353c8
+    DialogueText: "P: I was thinking, and well\u2026 "
+    Position: {x: 8061.143, y: 102.85714}
+  - NodeGUID: 65a448b2-3515-48f5-b120-6d989d2f4a62
+    DialogueText: 'P: We''ve been together on and off for a few years now.'
+    Position: {x: 8406.857, y: 102.85714}
+  - NodeGUID: 7043db48-d5b3-4383-850b-0ee278152a34
+    DialogueText: "P: And it has just come to my realization that we never had any
+      talks about moving in together\u2026 "
+    Position: {x: 8926.857, y: 102.85714}
+  - NodeGUID: ddb95531-66b6-49ec-a103-aac9bdfc85da
+    DialogueText: 'Y: [-1] Well, I''m all yours currently // [-1] Well, spit it out.
+      I''m here waiting. '
+    Position: {x: 7381.143, y: 465.7143}
+  - NodeGUID: 03feee72-0c38-4aef-b7bf-849ef981c0f1
+    DialogueText: 'P: Calm down, let me speak first before I regret talking about
+      this.'
+    Position: {x: 7946.2856, y: 465.7143}
+  - NodeGUID: 0f06cab9-5d4d-4c6b-9123-09405b87b1f1
+    DialogueText: 'Y: We could keep that conversation open I''m not against it'
+    Position: {x: 10364, y: 183.42857}
+  - NodeGUID: 17b40735-e5ef-4bf2-81b4-25a1c48fab6b
+    DialogueText: "Y: [-1] Um, I'm not sure\u2026 I'm conflicted. I don't know if
+      I'm ready for that commitment "
+    Position: {x: 10364, y: 54.285713}
+  - NodeGUID: 3cdd02aa-34b3-43c2-b69b-8498040fd008
+    DialogueText: 'P: I just want to know if you feel the same way I do.'
+    Position: {x: 9672, y: 102.85714}
+  - NodeGUID: 7cbdd25e-9688-4c2d-9928-0ef4291bf606
+    DialogueText: 'P: Sigh'
+    Position: {x: 11247.429, y: 54.285713}
+  - NodeGUID: 65893fd9-8999-4d1a-b991-c586f1664086
+    DialogueText: 'P: I understand. '
+    Position: {x: 11474.286, y: 54.285713}
+  - NodeGUID: 823da765-ba34-4d33-99a5-2f3212630de0
+    DialogueText: 'P: But I have one last question '
+    Position: {x: 11738.286, y: 54.285713}
+  - NodeGUID: 296d6268-867d-4f35-a9ba-53f61df2c243
+    DialogueText: "P: That's hopeful\u2026"
+    Position: {x: 11247.429, y: 183.42857}
+  - NodeGUID: d96fa269-c4b5-474c-8229-9cbbb19997a0
+    DialogueText: 'P: One more question before we end the night'
+    Position: {x: 11522.857, y: 183.42857}
+  - NodeGUID: daffae4d-5ec0-48ba-ab0e-e2d9621c9400
+    DialogueText: 'P: Do you love me?'
+    Position: {x: 12444, y: 134.85715}
+  - NodeGUID: d2d2128d-e942-40ef-be1d-d18565769f4b
+    DialogueText: 'Y: Yea?'
+    Position: {x: 12197.143, y: 134.85715}
+  - NodeGUID: 8b72f229-ca7e-4ff4-8c88-d7ef44183378
+    DialogueText: 'Y: I don''t know'
+    Position: {x: 12828, y: 182.85715}
+  - NodeGUID: 1ba92a9b-4a1f-4de4-88e2-fe071589c775
+    DialogueText: 'Y: No'
+    Position: {x: 12828, y: 304.57144}
+  - NodeGUID: df47bffa-908a-4798-b95a-c45975f05cae
+    DialogueText: 'Y: Yes '
+    Position: {x: 12828, y: 48}
+  ExposedProperties: []
+  CommentBlockData: []

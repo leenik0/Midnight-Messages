@@ -9026,7 +9026,7 @@ MonoBehaviour:
   - {fileID: 23038283}
   - {fileID: 134083594}
   - {fileID: 238263633}
-  optionPrefab: {fileID: 5501318391115750333, guid: f23f8f3d29645a24181ae93e802d7d55, type: 3}
+  optionPrefab: {fileID: -5502512921287077507, guid: 9f1e52dbf3b2d004cbf55b8efbecac3a, type: 3}
   bufferBottom: {fileID: 1073857284}
 --- !u!114 &850210078
 MonoBehaviour:
@@ -20292,7 +20292,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a8626b051049bdd4ab581a6ec9983e71, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Storyboard
-  dialogue: {fileID: 11400000, guid: 63dbbcb91e7ea3445a299da4f7017076, type: 2}
+  dialogue: {fileID: 11400000, guid: fc14c90c7971b114cae9c1e15c750e27, type: 2}
 --- !u!114 &1930371787
 MonoBehaviour:
   m_ObjectHideFlags: 0

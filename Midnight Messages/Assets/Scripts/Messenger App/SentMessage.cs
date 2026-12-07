@@ -37,7 +37,16 @@ public class SentMessage : MonoBehaviour
 
     public void SetMessageProperties(TextMessage textMessage, bool align)
     {
-        textComp.text = textMessage.messageBody;
+
+        string text = textMessage.messageBody;
+        if (textMessage.messageBody.Contains("(FAILURE)"))
+        {
+            text = text.Remove(text.IndexOf("(FAILURE)"), "(FAILURE)".Length);
+        }
+        textComp.text = text;
+
+
+
         message = textMessage;
 
         // makes textInfo.lineCount actually work lmao
@@ -67,7 +76,7 @@ public class SentMessage : MonoBehaviour
         if (textComp.textInfo.lineCount == 1)
         {
             //    // make it so the width shrinks if the message is short
-            imageRectTransform.sizeDelta = new Vector2((textComp.textBounds.size.x), imageRectTransform.rect.height);
+            imageRectTransform.sizeDelta = new Vector2((textComp.textBounds.size.x + textComp.textBounds.size.x * 0.1f), imageRectTransform.rect.height);
             textComp.rectTransform.sizeDelta = new Vector2((textComp.textBounds.size.x), textComp.rectTransform.rect.height);
             //imageRectTransform.sizeDelta = new Vector2((textComp.text.Length + 2) / imageRectTransform.rect.width, imageRectTransform.rect.height);
         }

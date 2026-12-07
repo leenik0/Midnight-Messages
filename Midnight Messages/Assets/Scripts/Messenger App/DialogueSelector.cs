@@ -65,7 +65,6 @@ public class DialogueSelector : MonoBehaviour
             //optionChild.transform.position = new Vector3(0, transform.position.y, optionChild.transform.position.z); // set position to be centerd on the phone, just a bit above the circle
             optionChild.transform.SetAsFirstSibling();
             optionChild.gameObject.SetActive(false);
-
             optionChild.SetMessageProperties(choices[i], false);
 
             //StartCoroutine(SetProperties(optionChild, choices[i], false));

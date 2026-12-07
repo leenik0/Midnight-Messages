@@ -66,6 +66,11 @@ public class MessageManager : MonoBehaviour
 
         //TODO: add an animation for the typing partner messages
 
+        if(message.messageBody.Contains("(FAILURE)"))
+        {
+            message.SetMessageBody("Message Failed to Send");
+        }
+
         SentMessage sentMessage;
         switch (message)
         {

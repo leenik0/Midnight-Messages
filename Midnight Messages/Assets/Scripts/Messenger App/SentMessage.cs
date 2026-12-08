@@ -35,7 +35,7 @@ public class SentMessage : MonoBehaviour
             ((RectTransform)transform).sizeDelta = new Vector2(0.1f, ((RectTransform)imageComp.transform).rect.height);
     }
 
-    public void SetMessageProperties(TextMessage textMessage, bool align)
+    public void SetMessageProperties(TextMessage textMessage, bool align = false)
     {
 
         string text = textMessage.messageBody;
@@ -89,6 +89,10 @@ public class SentMessage : MonoBehaviour
         gameObject.name = "Sent Message: " + (textMessage.messageBody.Length <= 10 ? textMessage.messageBody : textMessage.messageBody[..10] + "...");
 
         if(message.GetType() == typeof(PartnerMessage))
+        {
+            Storyboard.Instance.SendNextMessages();
+        }
+        if(message.GetType() == typeof(PlayerMessage) && Storyboard.Instance.playerChoosesMessages == false)
         {
             Storyboard.Instance.SendNextMessages();
         }

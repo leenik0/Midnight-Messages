@@ -8493,6 +8493,55 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 4131eddff8cf1f04e84ac5eaefd8167c, type: 3}
+--- !u!1 &721036412
+GameObject:
+    m_ObjectHideFlags: 0
+    m_CorrespondingSourceObject: {fileID: 0}
+    m_PrefabInstance: {fileID: 0}
+    m_PrefabAsset: {fileID: 0}
+    serializedVersion: 6
+    m_Component:
+    - component: {fileID: 721036414}
+    - component: {fileID: 721036413}
+    m_Layer: 0
+    m_Name: Global Volume
+    m_TagString: Untagged
+    m_Icon: {fileID: 0}
+    m_NavMeshLayer: 0
+    m_StaticEditorFlags: 0
+    m_IsActive: 1
+--- !u!114 &721036413
+MonoBehaviour:
+    m_ObjectHideFlags: 0
+    m_CorrespondingSourceObject: {fileID: 0}
+    m_PrefabInstance: {fileID: 0}
+    m_PrefabAsset: {fileID: 0}
+    m_GameObject: {fileID: 721036412}
+    m_Enabled: 1
+    m_EditorHideFlags: 0
+    m_Script: {fileID: 11500000, guid: 172515602e62fb746b5d573b38a5fe58, type: 3}
+    m_Name: 
+    m_EditorClassIdentifier: Unity.RenderPipelines.Core.Runtime::UnityEngine.Rendering.Volume
+    m_IsGlobal: 1
+    priority: 0
+    blendDistance: 0
+    weight: 1
+    sharedProfile: {fileID: 11400000, guid: efc740ef2b10f6747a313ab584a73859, type: 2}
+--- !u!4 &721036414
+Transform:
+    m_ObjectHideFlags: 0
+    m_CorrespondingSourceObject: {fileID: 0}
+    m_PrefabInstance: {fileID: 0}
+    m_PrefabAsset: {fileID: 0}
+    m_GameObject: {fileID: 721036412}
+    serializedVersion: 2
+    m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+    m_LocalPosition: {x: -0.045288086, y: -1.9013367, z: 7.2281923}
+    m_LocalScale: {x: 1, y: 1, z: 1}
+    m_ConstrainProportionsScale: 0
+    m_Children: []
+    m_Father: {fileID: 0}
+    m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &732340507
 GameObject:
   m_ObjectHideFlags: 0
@@ -9880,6 +9929,57 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!1 &870414032
+GameObject:
+    m_ObjectHideFlags: 0
+    m_CorrespondingSourceObject: {fileID: 0}
+    m_PrefabInstance: {fileID: 0}
+    m_PrefabAsset: {fileID: 0}
+    serializedVersion: 6
+    m_Component:
+    - component: {fileID: 870414034}
+    - component: {fileID: 870414033}
+    m_Layer: 0
+    m_Name: AutoVignette
+    m_TagString: Untagged
+    m_Icon: {fileID: 0}
+    m_NavMeshLayer: 0
+    m_StaticEditorFlags: 0
+    m_IsActive: 1
+--- !u!114 &870414033
+MonoBehaviour:
+    m_ObjectHideFlags: 0
+    m_CorrespondingSourceObject: {fileID: 0}
+    m_PrefabInstance: {fileID: 0}
+    m_PrefabAsset: {fileID: 0}
+    m_GameObject: {fileID: 870414032}
+    m_Enabled: 1
+    m_EditorHideFlags: 0
+    m_Script: {fileID: 11500000, guid: 312068f857936fc4e890fd623cb14f1f, type: 3}
+    m_Name: 
+    m_EditorClassIdentifier: Assembly-CSharp::AutoVignette
+    globalVolume: {fileID: 721036413}
+    exhaustionMeter: {fileID: 11400000, guid: 0a2a90d86cc8e7943b1bb8d6572375c4, type: 2}
+    targetIntensity: 0
+    adjustSpeed: 2
+    pulseEffect: 0
+    pulseSpeed: 3
+    minPulseIntensity: 0.2
+--- !u!4 &870414034
+Transform:
+    m_ObjectHideFlags: 0
+    m_CorrespondingSourceObject: {fileID: 0}
+    m_PrefabInstance: {fileID: 0}
+    m_PrefabAsset: {fileID: 0}
+    m_GameObject: {fileID: 870414032}
+    serializedVersion: 2
+    m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+    m_LocalPosition: {x: -0.02862, y: -1.68357, z: -0.09418}
+    m_LocalScale: {x: 1, y: 1, z: 1}
+    m_ConstrainProportionsScale: 0
+    m_Children: []
+    m_Father: {fileID: 0}
+    m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &872774797
 GameObject:
   m_ObjectHideFlags: 0
@@ -20669,7 +20769,7 @@ MonoBehaviour:
   hour: 21
   secondsPerHour: 60
   clockText: {fileID: 1827729435}
-  exhaustionMeter: {fileID: 0}
+  exhaustionMeter: {fileID: 11400000, guid: 0a2a90d86cc8e7943b1bb8d6572375c4, type: 2}
 --- !u!1 &1869106382
 GameObject:
   m_ObjectHideFlags: 0
@@ -25083,3 +25183,5 @@ SceneRoots:
   - {fileID: 1857486448}
   - {fileID: 1251434592}
   - {fileID: 858225261}
+  - {fileID: 721036414}
+  - {fileID: 870414034}

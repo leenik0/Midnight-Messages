@@ -41,7 +41,7 @@ public class AutoVignette : MonoBehaviour
     {
         if (_vignette == null) return;
         targetIntensity = exhaustionMeter.getStatus() / 10;
-        Debug.Log(exhaustionMeter.getStatus());
+        //Debug.Log(exhaustionMeter.getStatus());
 
         if (pulseEffect)
         {

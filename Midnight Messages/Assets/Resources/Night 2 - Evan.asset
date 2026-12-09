@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78b3fd9154634ebdb8c8a48960b9a16a, type: 3}
+  m_Name: Night 2 - Evan
+  m_EditorClassIdentifier: Runtime::Subtegral.DialogueSystem.DataContainers.DialogueContainer
+  NodeLinks:
+  - BaseNodeGUID: a45ddeda-d0a4-493c-abbe-e368a65b1f8f
+    PortName: Next
+    TargetNodeGUID: 6ac72628-3ec7-4343-bd9f-db504bdabecb
+  - BaseNodeGUID: 6ac72628-3ec7-4343-bd9f-db504bdabecb
+    PortName: Option 1
+    TargetNodeGUID: f8bc6eef-8262-4ea1-9d18-39e8afc10b4c
+  - BaseNodeGUID: f8bc6eef-8262-4ea1-9d18-39e8afc10b4c
+    PortName: Option 1
+    TargetNodeGUID: f1803679-7e84-4836-a925-7c8f4de0bd73
+  - BaseNodeGUID: f1803679-7e84-4836-a925-7c8f4de0bd73
+    PortName: Option 1
+    TargetNodeGUID: 2fe46382-43b7-4e3b-bc5f-c3d60f65340f
+  - BaseNodeGUID: 2fe46382-43b7-4e3b-bc5f-c3d60f65340f
+    PortName: Option 1
+    TargetNodeGUID: d0dd1beb-8231-4929-8e0b-a4366a3b3ffe
+  - BaseNodeGUID: d0dd1beb-8231-4929-8e0b-a4366a3b3ffe
+    PortName: Option 1
+    TargetNodeGUID: ddf51ec5-6f4b-449c-a5a6-c128cb348c07
+  - BaseNodeGUID: ddf51ec5-6f4b-449c-a5a6-c128cb348c07
+    PortName: Option 1
+    TargetNodeGUID: 69efad9d-578a-4753-b3f3-2f8497e6050d
+  - BaseNodeGUID: 69efad9d-578a-4753-b3f3-2f8497e6050d
+    PortName: Option 1
+    TargetNodeGUID: f6ab8e6f-bd65-47e9-8222-ce94cffa379e
+  - BaseNodeGUID: f6ab8e6f-bd65-47e9-8222-ce94cffa379e
+    PortName: Option 1
+    TargetNodeGUID: 5090c34f-66a1-4674-91aa-88b922ced7f4
+  - BaseNodeGUID: 5090c34f-66a1-4674-91aa-88b922ced7f4
+    PortName: Option 1
+    TargetNodeGUID: 525c1f1e-014e-4c17-9e35-84134ac91ca1
+  DialogueNodeData:
+  - NodeGUID: 6ac72628-3ec7-4343-bd9f-db504bdabecb
+    DialogueText: 'Y: Yo, hey, I got a quick question.'
+    Position: {x: 226.28572, y: 200}
+  - NodeGUID: f8bc6eef-8262-4ea1-9d18-39e8afc10b4c
+    DialogueText: 'P: I''m here. What do you need?'
+    Position: {x: 596, y: 200}
+  - NodeGUID: f1803679-7e84-4836-a925-7c8f4de0bd73
+    DialogueText: 'Y: It''s Zel''s birthday in a few days. What do you think I should
+      get her?'
+    Position: {x: 969.71423, y: 200}
+  - NodeGUID: 2fe46382-43b7-4e3b-bc5f-c3d60f65340f
+    DialogueText: 'P: What? Why are you asking me? You''re their partner. I don''t
+      really talk to Zel. You should know what they like.'
+    Position: {x: 1658.2858, y: 200}
+  - NodeGUID: d0dd1beb-8231-4929-8e0b-a4366a3b3ffe
+    DialogueText: 'Y: I know, but you''ve gotten killer gifts for your past relationships.
+      I thought maybe you could share some of that smooth groove you have for getting
+      gifts for partners.'
+    Position: {x: 2556.5715, y: 200}
+  - NodeGUID: ddf51ec5-6f4b-449c-a5a6-c128cb348c07
+    DialogueText: 'P: It''s called listening to your partner.'
+    Position: {x: 3780.5715, y: 200}
+  - NodeGUID: 69efad9d-578a-4753-b3f3-2f8497e6050d
+    DialogueText: 'P: You think I always know what to get my relationships?'
+    Position: {x: 4194.2856, y: 200}
+  - NodeGUID: f6ab8e6f-bd65-47e9-8222-ce94cffa379e
+    DialogueText: 'P: Listening will prove to be a useful tool for you, especially
+      since it''s Zel''s birthday soon.'
+    Position: {x: 4734.2856, y: 200}
+  - NodeGUID: 5090c34f-66a1-4674-91aa-88b922ced7f4
+    DialogueText: 'Y: Ok, but sometimes when we get the chance to talk, it''s only
+      at night, texting. It gets hazy for me.'
+    Position: {x: 5523.428, y: 200}
+  - NodeGUID: 525c1f1e-014e-4c17-9e35-84134ac91ca1
+    DialogueText: 'P: Then look back at your messages in the morning. Trust me, it''ll
+      help.'
+    Position: {x: 6280.5713, y: 200}
+  ExposedProperties: []
+  CommentBlockData: []

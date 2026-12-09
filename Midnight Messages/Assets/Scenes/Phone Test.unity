@@ -11018,13 +11018,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7688ce18eaef9cf4ebe6ea6ae871eee5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MessageManager
-  relationshipBehavior: {fileID: 11400000, guid: f9be9384c2f53824da12a6162602ec16, type: 2}
   scrollContent: {fileID: 1575217417}
   bufferBottom: {fileID: 2103794239}
   playerMessagePrefab: {fileID: 5501318391115750333, guid: 88e109ce72f6c1440b352679675c7f47, type: 3}
   partnerMessagePrefab: {fileID: 9048996016594599421, guid: 49f846addef491e499d392bf231e07fb, type: 3}
   playerMessageColor: {r: 0.2901961, g: 0.54901963, b: 0.7568628, a: 1}
   partnerMessageColor: {r: 0.8274511, g: 0.8274511, b: 0.8274511, a: 1}
+  exhaustionMeter: {fileID: 11400000, guid: 0a2a90d86cc8e7943b1bb8d6572375c4, type: 2}
+  exhaustionThreshold: 4
+  relationshipBehavior: {fileID: 11400000, guid: f9be9384c2f53824da12a6162602ec16, type: 2}
 --- !u!114 &850210077
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11057,6 +11059,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Storyboard
   dialogue: {fileID: 11400000, guid: 6344161f98ed7984ebb4ee50f1737d21, type: 2}
+  playerChoosesMessages: 1
 --- !u!1 &858225258
 GameObject:
   m_ObjectHideFlags: 0
@@ -15495,7 +15498,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!65 &1251434589
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -22290,6 +22293,7 @@ MonoBehaviour:
   secondsPerHour: 60
   clockText: {fileID: 1827729435}
   exhaustionMeter: {fileID: 11400000, guid: 0a2a90d86cc8e7943b1bb8d6572375c4, type: 2}
+  sleepButton: {fileID: 0}
 --- !u!1 &1869106382
 GameObject:
   m_ObjectHideFlags: 0
@@ -22901,7 +22905,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a8626b051049bdd4ab581a6ec9983e71, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Storyboard
-  dialogue: {fileID: 11400000, guid: fc14c90c7971b114cae9c1e15c750e27, type: 2}
+  dialogue: {fileID: 11400000, guid: 63dbbcb91e7ea3445a299da4f7017076, type: 2}
+  playerChoosesMessages: 0
 --- !u!114 &1930371787
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22933,13 +22938,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7688ce18eaef9cf4ebe6ea6ae871eee5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MessageManager
-  relationshipBehavior: {fileID: 11400000, guid: f9be9384c2f53824da12a6162602ec16, type: 2}
   scrollContent: {fileID: 1869106382}
   bufferBottom: {fileID: 587743126}
   playerMessagePrefab: {fileID: 5501318391115750333, guid: 88e109ce72f6c1440b352679675c7f47, type: 3}
   partnerMessagePrefab: {fileID: 9048996016594599421, guid: 49f846addef491e499d392bf231e07fb, type: 3}
   playerMessageColor: {r: 0.2901961, g: 0.54901963, b: 0.7568628, a: 1}
   partnerMessageColor: {r: 0.8274511, g: 0.8274511, b: 0.8274511, a: 1}
+  exhaustionMeter: {fileID: 0}
+  exhaustionThreshold: 4
+  relationshipBehavior: {fileID: 11400000, guid: f9be9384c2f53824da12a6162602ec16, type: 2}
 --- !u!1 &1930609104
 GameObject:
   m_ObjectHideFlags: 0

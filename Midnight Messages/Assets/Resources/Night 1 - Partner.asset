@@ -34,12 +34,6 @@ MonoBehaviour:
   - BaseNodeGUID: 58bb37a2-3444-40f9-80e4-a87aef51a932
     PortName: Option 3
     TargetNodeGUID: 1b2e8e9e-95a0-47b0-adaf-0eea73a41900
-  - BaseNodeGUID: 0566e388-1a55-4b06-b31e-e4bf33025b90
-    PortName: Option 1
-    TargetNodeGUID: 5d1df169-c3f7-42b9-97ec-febe9891686e
-  - BaseNodeGUID: 5281db93-8fa4-4be6-9c1b-d9cf55c8d002
-    PortName: Option 1
-    TargetNodeGUID: 58bb37a2-3444-40f9-80e4-a87aef51a932
   - BaseNodeGUID: 5d1df169-c3f7-42b9-97ec-febe9891686e
     PortName: Option 1
     TargetNodeGUID: 0bb02cc5-8c48-4d00-aa70-1d37c6e0467b
@@ -49,18 +43,6 @@ MonoBehaviour:
   - BaseNodeGUID: 1b2e8e9e-95a0-47b0-adaf-0eea73a41900
     PortName: Option 1
     TargetNodeGUID: 02b0256a-9967-44f7-8466-3c24756fd096
-  - BaseNodeGUID: 02b0256a-9967-44f7-8466-3c24756fd096
-    PortName: Option 2
-    TargetNodeGUID: 56f3f770-8a4c-4565-8037-b7ace030bf78
-  - BaseNodeGUID: 02b0256a-9967-44f7-8466-3c24756fd096
-    PortName: Option 1
-    TargetNodeGUID: 09f05685-f4ee-45e5-a510-5c547a98b5fd
-  - BaseNodeGUID: 5e33cdcb-5e2f-4458-b32c-a244151aa0b3
-    PortName: Option 2
-    TargetNodeGUID: 56f3f770-8a4c-4565-8037-b7ace030bf78
-  - BaseNodeGUID: 5e33cdcb-5e2f-4458-b32c-a244151aa0b3
-    PortName: Option 1
-    TargetNodeGUID: 09f05685-f4ee-45e5-a510-5c547a98b5fd
   - BaseNodeGUID: 09f05685-f4ee-45e5-a510-5c547a98b5fd
     PortName: Option 1
     TargetNodeGUID: 1031afdb-9918-41e2-b923-9228868952aa
@@ -109,12 +91,6 @@ MonoBehaviour:
   - BaseNodeGUID: 7d898736-6ffd-46cb-9b44-9622947ef9e9
     PortName: Option 1
     TargetNodeGUID: 56c19702-323e-406a-94d3-f760fd9ae836
-  - BaseNodeGUID: 50ca5a1a-3139-4a9a-949f-0a96550e7915
-    PortName: Option 1
-    TargetNodeGUID: e1f17736-0f7f-407c-917f-a6d78d919569
-  - BaseNodeGUID: e11b1f99-0899-4dc7-807c-44e72a5795c7
-    PortName: Option 1
-    TargetNodeGUID: 50ca5a1a-3139-4a9a-949f-0a96550e7915
   - BaseNodeGUID: e1f17736-0f7f-407c-917f-a6d78d919569
     PortName: Option 1
     TargetNodeGUID: 56c19702-323e-406a-94d3-f760fd9ae836
@@ -124,12 +100,72 @@ MonoBehaviour:
   - BaseNodeGUID: e1664698-2da1-4f2c-8b20-fa36a154bb25
     PortName: Option 1
     TargetNodeGUID: 12fdf1f5-2402-4e65-ad9f-6407bde60542
-  - BaseNodeGUID: 12fdf1f5-2402-4e65-ad9f-6407bde60542
+  - BaseNodeGUID: 9754028f-c6e5-4682-9e9b-d092619324e5
+    PortName: Option 1
+    TargetNodeGUID: ac5f6efb-4f8e-485e-864b-38217c1bc612
+  - BaseNodeGUID: 9754028f-c6e5-4682-9e9b-d092619324e5
+    PortName: Option 2
+    TargetNodeGUID: ba77bc43-c761-45bc-b197-ad38a1dd8e7e
+  - BaseNodeGUID: 9754028f-c6e5-4682-9e9b-d092619324e5
+    PortName: Option 3
+    TargetNodeGUID: 1b2e8e9e-95a0-47b0-adaf-0eea73a41900
+  - BaseNodeGUID: 0bb02cc5-8c48-4d00-aa70-1d37c6e0467b
+    PortName: Option 1
+    TargetNodeGUID: ac5f6efb-4f8e-485e-864b-38217c1bc612
+  - BaseNodeGUID: 0bb02cc5-8c48-4d00-aa70-1d37c6e0467b
+    PortName: Option 2
+    TargetNodeGUID: ba77bc43-c761-45bc-b197-ad38a1dd8e7e
+  - BaseNodeGUID: 0bb02cc5-8c48-4d00-aa70-1d37c6e0467b
+    PortName: Option 3
+    TargetNodeGUID: 1b2e8e9e-95a0-47b0-adaf-0eea73a41900
+  - BaseNodeGUID: ba77bc43-c761-45bc-b197-ad38a1dd8e7e
+    PortName: Option 1
+    TargetNodeGUID: 1a929359-4cd0-4566-887c-b05c0813ddca
+  - BaseNodeGUID: ddbc48af-dda6-4c32-9c33-7e90347763b0
+    PortName: Option 1
+    TargetNodeGUID: 9754028f-c6e5-4682-9e9b-d092619324e5
+  - BaseNodeGUID: 0566e388-1a55-4b06-b31e-e4bf33025b90
+    PortName: Option 1
+    TargetNodeGUID: 5d1df169-c3f7-42b9-97ec-febe9891686e
+  - BaseNodeGUID: 5281db93-8fa4-4be6-9c1b-d9cf55c8d002
+    PortName: Option 1
+    TargetNodeGUID: 58bb37a2-3444-40f9-80e4-a87aef51a932
+  - BaseNodeGUID: 5e33cdcb-5e2f-4458-b32c-a244151aa0b3
+    PortName: Option 2
+    TargetNodeGUID: 56f3f770-8a4c-4565-8037-b7ace030bf78
+  - BaseNodeGUID: 5e33cdcb-5e2f-4458-b32c-a244151aa0b3
+    PortName: Option 1
+    TargetNodeGUID: 09f05685-f4ee-45e5-a510-5c547a98b5fd
+  - BaseNodeGUID: 1a929359-4cd0-4566-887c-b05c0813ddca
+    PortName: Option 2
+    TargetNodeGUID: 56f3f770-8a4c-4565-8037-b7ace030bf78
+  - BaseNodeGUID: 1a929359-4cd0-4566-887c-b05c0813ddca
+    PortName: Option 1
+    TargetNodeGUID: 09f05685-f4ee-45e5-a510-5c547a98b5fd
+  - BaseNodeGUID: 02b0256a-9967-44f7-8466-3c24756fd096
+    PortName: Option 2
+    TargetNodeGUID: 56f3f770-8a4c-4565-8037-b7ace030bf78
+  - BaseNodeGUID: 02b0256a-9967-44f7-8466-3c24756fd096
+    PortName: Option 1
+    TargetNodeGUID: 09f05685-f4ee-45e5-a510-5c547a98b5fd
+  - BaseNodeGUID: 50ca5a1a-3139-4a9a-949f-0a96550e7915
+    PortName: Option 1
+    TargetNodeGUID: e1f17736-0f7f-407c-917f-a6d78d919569
+  - BaseNodeGUID: e11b1f99-0899-4dc7-807c-44e72a5795c7
+    PortName: Option 1
+    TargetNodeGUID: 50ca5a1a-3139-4a9a-949f-0a96550e7915
+  - BaseNodeGUID: 86ffe8b6-d6a2-4994-9fcd-b73e30334f19
+    PortName: Option 2
+    TargetNodeGUID: 2cc6f96e-553a-47c0-a138-3910c1b569f5
+  - BaseNodeGUID: 86ffe8b6-d6a2-4994-9fcd-b73e30334f19
+    PortName: Option 1
+    TargetNodeGUID: ea411142-20f2-443d-a61b-d253f037a3f1
+  - BaseNodeGUID: 742b2dc7-38b7-4dae-bf8c-eea3357d7304
     PortName: Option 1
     TargetNodeGUID: 86ffe8b6-d6a2-4994-9fcd-b73e30334f19
-  - BaseNodeGUID: ea411142-20f2-443d-a61b-d253f037a3f1
+  - BaseNodeGUID: 12fdf1f5-2402-4e65-ad9f-6407bde60542
     PortName: Option 1
-    TargetNodeGUID: 7b47bf69-385a-4ba4-9cdf-8605c0bb71a4
+    TargetNodeGUID: 742b2dc7-38b7-4dae-bf8c-eea3357d7304
   - BaseNodeGUID: 2cc6f96e-553a-47c0-a138-3910c1b569f5
     PortName: Option 1
     TargetNodeGUID: 7b47bf69-385a-4ba4-9cdf-8605c0bb71a4
@@ -142,42 +178,18 @@ MonoBehaviour:
   - BaseNodeGUID: 7b47bf69-385a-4ba4-9cdf-8605c0bb71a4
     PortName: Option 2
     TargetNodeGUID: 698cd769-5cb4-407d-bc07-595a1d291c4e
-  - BaseNodeGUID: 9754028f-c6e5-4682-9e9b-d092619324e5
+  - BaseNodeGUID: ea411142-20f2-443d-a61b-d253f037a3f1
     PortName: Option 1
-    TargetNodeGUID: ac5f6efb-4f8e-485e-864b-38217c1bc612
-  - BaseNodeGUID: 9754028f-c6e5-4682-9e9b-d092619324e5
+    TargetNodeGUID: 6fc738f5-238a-4f46-ba11-41ee53910cbe
+  - BaseNodeGUID: 6fc738f5-238a-4f46-ba11-41ee53910cbe
+    PortName: Option 1
+    TargetNodeGUID: 8365ecd7-f973-4600-a5b5-e00722d32b80
+  - BaseNodeGUID: 6fc738f5-238a-4f46-ba11-41ee53910cbe
     PortName: Option 2
-    TargetNodeGUID: ba77bc43-c761-45bc-b197-ad38a1dd8e7e
-  - BaseNodeGUID: 9754028f-c6e5-4682-9e9b-d092619324e5
+    TargetNodeGUID: 698cd769-5cb4-407d-bc07-595a1d291c4e
+  - BaseNodeGUID: 6fc738f5-238a-4f46-ba11-41ee53910cbe
     PortName: Option 3
-    TargetNodeGUID: 1b2e8e9e-95a0-47b0-adaf-0eea73a41900
-  - BaseNodeGUID: 0bb02cc5-8c48-4d00-aa70-1d37c6e0467b
-    PortName: Option 1
-    TargetNodeGUID: ac5f6efb-4f8e-485e-864b-38217c1bc612
-  - BaseNodeGUID: 0bb02cc5-8c48-4d00-aa70-1d37c6e0467b
-    PortName: Option 2
-    TargetNodeGUID: ba77bc43-c761-45bc-b197-ad38a1dd8e7e
-  - BaseNodeGUID: 0bb02cc5-8c48-4d00-aa70-1d37c6e0467b
-    PortName: Option 3
-    TargetNodeGUID: 1b2e8e9e-95a0-47b0-adaf-0eea73a41900
-  - BaseNodeGUID: 86ffe8b6-d6a2-4994-9fcd-b73e30334f19
-    PortName: Option 2
-    TargetNodeGUID: 2cc6f96e-553a-47c0-a138-3910c1b569f5
-  - BaseNodeGUID: 86ffe8b6-d6a2-4994-9fcd-b73e30334f19
-    PortName: Option 1
-    TargetNodeGUID: ea411142-20f2-443d-a61b-d253f037a3f1
-  - BaseNodeGUID: 1a929359-4cd0-4566-887c-b05c0813ddca
-    PortName: Option 2
-    TargetNodeGUID: 56f3f770-8a4c-4565-8037-b7ace030bf78
-  - BaseNodeGUID: 1a929359-4cd0-4566-887c-b05c0813ddca
-    PortName: Option 1
-    TargetNodeGUID: 09f05685-f4ee-45e5-a510-5c547a98b5fd
-  - BaseNodeGUID: ddbc48af-dda6-4c32-9c33-7e90347763b0
-    PortName: Option 1
-    TargetNodeGUID: 9754028f-c6e5-4682-9e9b-d092619324e5
-  - BaseNodeGUID: ba77bc43-c761-45bc-b197-ad38a1dd8e7e
-    PortName: Option 1
-    TargetNodeGUID: 1a929359-4cd0-4566-887c-b05c0813ddca
+    TargetNodeGUID: e8549d1e-92f9-434a-9d8d-610913c42f84
   DialogueNodeData:
   - NodeGUID: 29529425-2e3b-4daa-8cd3-32ad2e6e017d
     DialogueText: 'P: Hey, honey, how was your day today?'
@@ -186,14 +198,6 @@ MonoBehaviour:
     DialogueText: 'P: Oh, I''m so sorry, honey. I know you have a lot on your plate.
       Maybe we should go out soon, to take your mind off things.'
     Position: {x: 1606.2858, y: -52}
-  - NodeGUID: 0566e388-1a55-4b06-b31e-e4bf33025b90
-    DialogueText: 'Y: [+1] It''s dragging along, but I''m working through it. You''ve
-      already made my day 100x better by texting me though!'
-    Position: {x: 706.2857, y: 180.57143}
-  - NodeGUID: 5281db93-8fa4-4be6-9c1b-d9cf55c8d002
-    DialogueText: 'Y: It''s been grueling. Work has been as it always has been, a
-      cluster fuck close to setting off the fuse in me'
-    Position: {x: 706.2857, y: 45.714287}
   - NodeGUID: 5d1df169-c3f7-42b9-97ec-febe9891686e
     DialogueText: 'P: Aww, you make my day better too <3'
     Position: {x: 1618.2858, y: 180.57143}
@@ -204,15 +208,10 @@ MonoBehaviour:
     Position: {x: 3398.8572, y: 45.714287}
   - NodeGUID: 1b2e8e9e-95a0-47b0-adaf-0eea73a41900
     DialogueText: 'Y: Yeah, I am. Sorry, I''m just tired. Been a long day. I''ll
-      have to think about it.'
+      have to think about it. // Yeah, I am. Sorry, I''m just tired. Been a long
+      day. I''ll have to think about it. We never change, huh. One person is always
+      tired.'
     Position: {x: 3398.8572, y: 350.85715}
-  - NodeGUID: 02b0256a-9967-44f7-8466-3c24756fd096
-    DialogueText: 'P: That''s great! Where do you think we should go?'
-    Position: {x: 4674.857, y: 350.85715}
-  - NodeGUID: 5e33cdcb-5e2f-4458-b32c-a244151aa0b3
-    DialogueText: 'P: Oh, ok, so I give you a third chance to pick your disheveled
-      self up, and this is the respect I get. The same shit over and over every time.'
-    Position: {x: 4689.714, y: 45.714287}
   - NodeGUID: 09f05685-f4ee-45e5-a510-5c547a98b5fd
     DialogueText: 'Y: [+1] Wait, we should go to the fancy restaurant.'
     Position: {x: 6134.857, y: 45.714287}
@@ -225,7 +224,8 @@ MonoBehaviour:
       I can''t wait to try the scallops.'
     Position: {x: 7184, y: 45.714287}
   - NodeGUID: 0ab34edf-abc5-464b-8ded-f96a17f3dab8
-    DialogueText: 'P: Yea, we need to find a date that''s better aligned for us.'
+    DialogueText: 'P: Yea, we need to find a date that''s better aligned for us.
+      // Are you kidding me? The one day I''m actually free. Go to hell.'
     Position: {x: 7184, y: 205.14285}
   - NodeGUID: 0c963605-b594-4463-8ae9-dfd1bf2dfeb7
     DialogueText: 'Y: It''s starting to get late now. Maybe we should start heading
@@ -254,12 +254,6 @@ MonoBehaviour:
   - NodeGUID: 7d898736-6ffd-46cb-9b44-9622947ef9e9
     DialogueText: 'Y: Sure, whatever. Well, what''s the exception?'
     Position: {x: 10733.715, y: 192}
-  - NodeGUID: 50ca5a1a-3139-4a9a-949f-0a96550e7915
-    DialogueText: 'Y: Well? Except what?'
-    Position: {x: 11065.715, y: 45.714287}
-  - NodeGUID: e11b1f99-0899-4dc7-807c-44e72a5795c7
-    DialogueText: 'Y: [-1] Yeah, yeah. I know. '
-    Position: {x: 10733.715, y: 45.714287}
   - NodeGUID: e1f17736-0f7f-407c-917f-a6d78d919569
     DialogueText: 'P: Wow, rude. '
     Position: {x: 11429.715, y: 45.714287}
@@ -271,52 +265,88 @@ MonoBehaviour:
   - NodeGUID: e1664698-2da1-4f2c-8b20-fa36a154bb25
     DialogueText: 'Y: Cute.'
     Position: {x: 13144.571, y: 142.85715}
-  - NodeGUID: 12fdf1f5-2402-4e65-ad9f-6407bde60542
-    DialogueText: 'Y: [+1] I''m being serious. How was your day? I genuinely care.'
-    Position: {x: 13380.571, y: 142.85715}
-  - NodeGUID: ea411142-20f2-443d-a61b-d253f037a3f1
-    DialogueText: 'Y: [-1] What, how is that good? You deserve that promotion '
-    Position: {x: 14722.857, y: 21.714287}
-  - NodeGUID: 2cc6f96e-553a-47c0-a138-3910c1b569f5
-    DialogueText: 'Y: [+1] Really? How have you not gotten it yet? You should be
-      at the top of that list!'
-    Position: {x: 14722.857, y: 201.71428}
-  - NodeGUID: 7b47bf69-385a-4ba4-9cdf-8605c0bb71a4
-    DialogueText: 'P: Thank you so much, sweetie! It was extremely competitive, but
-      I pushed through! Can''t wait to see where this takes us! Anyways, I''m beat.
-      I''ll talk to you tomorrow. Good night :)'
-    Position: {x: 15499.429, y: 104}
-  - NodeGUID: 698cd769-5cb4-407d-bc07-595a1d291c4e
-    DialogueText: 'Y: [+1] Good night'
-    Position: {x: 16824.572, y: 104}
-  - NodeGUID: e8549d1e-92f9-434a-9d8d-610913c42f84
-    DialogueText: 'Y: [-1] Night'
-    Position: {x: 16824.572, y: 249.7143}
   - NodeGUID: 9754028f-c6e5-4682-9e9b-d092619324e5
     DialogueText: 'P: Work caught up again? Are you sure you''re ok? We can go out
-      if you need to.'
+      if you need to. // Why is it every night after work, you''re always like this!
+      I was going to ask if you wanted to go out, but now I''m not sure'
     Position: {x: 1618.2858, y: 353.7143}
   - NodeGUID: 0bb02cc5-8c48-4d00-aa70-1d37c6e0467b
     DialogueText: 'P: I also haven''t had the best day. The only thing I could think
       about today was you. I was thinking we could go out tomorrow'
     Position: {x: 2010.2858, y: 157.14285}
-  - NodeGUID: 86ffe8b6-d6a2-4994-9fcd-b73e30334f19
-    DialogueText: 'P: My day was good. I''m still waiting on that promotion I was
-      supposed to get by now.  :)'
-    Position: {x: 14029.144, y: 142.85715}
-  - NodeGUID: 1a929359-4cd0-4566-887c-b05c0813ddca
-    DialogueText: 'P: Actually, I just got a text from my boss. I need to work tomorrow.'
-    Position: {x: 4674.857, y: 205.14285}
-  - NodeGUID: ddbc48af-dda6-4c32-9c33-7e90347763b0
-    DialogueText: 'Y: [-1] It''s been alright. '
-    Position: {x: 706.2857, y: 302.2857}
   - NodeGUID: ba77bc43-c761-45bc-b197-ad38a1dd8e7e
     DialogueText: 'Y: [+1] Yeah, I''d love to! While I enjoy the company of coworkers,
       I deserve some affection from time to time with you, rather than being the
       butt of the joke with them.'
     Position: {x: 3398.8572, y: 205.14285}
+  - NodeGUID: ddbc48af-dda6-4c32-9c33-7e90347763b0
+    DialogueText: 'Y: [-1] It''s been alright.'
+    Position: {x: 707.4285, y: 313.14285}
+  - NodeGUID: 0566e388-1a55-4b06-b31e-e4bf33025b90
+    DialogueText: 'Y: [+1] It''s dragging along, but I''m working through it. You''ve
+      already made my day 100x better by texting me though!'
+    Position: {x: 707.4285, y: 191.42857}
+  - NodeGUID: 5281db93-8fa4-4be6-9c1b-d9cf55c8d002
+    DialogueText: 'Y: It''s been grueling. Work has been as it always has been, a
+      cluster fuck close to setting off the fuse in me'
+    Position: {x: 707.4285, y: 56.571426}
+  - NodeGUID: 5e33cdcb-5e2f-4458-b32c-a244151aa0b3
+    DialogueText: 'P: Oh, ok, so I give you a third chance to pick your disheveled
+      self up, and this is the respect I get. The same shit over and over every time.'
+    Position: {x: 4741.1426, y: 45.714287}
+  - NodeGUID: 1a929359-4cd0-4566-887c-b05c0813ddca
+    DialogueText: 'P: Actually, I just got a text from my boss. I need to work tomorrow.
+      // That''s great! Where do you think we should go?'
+    Position: {x: 4726.2856, y: 205.14285}
+  - NodeGUID: 02b0256a-9967-44f7-8466-3c24756fd096
+    DialogueText: 'P: That''s great! Where do you think we should go? // Really?
+      Nothing ever changes? It''s more like you never change.'
+    Position: {x: 4726.2856, y: 350.85715}
+  - NodeGUID: 50ca5a1a-3139-4a9a-949f-0a96550e7915
+    DialogueText: 'Y: Well? Except what?'
+    Position: {x: 11174.857, y: -80.57143}
+  - NodeGUID: e11b1f99-0899-4dc7-807c-44e72a5795c7
+    DialogueText: 'Y: [-1] Yeah, yeah. I know. // Yeah, yeah, whatever. I know. Maybe
+      it was more like I didn''t care. '
+    Position: {x: 10585.144, y: 45.714287}
+  - NodeGUID: 86ffe8b6-d6a2-4994-9fcd-b73e30334f19
+    DialogueText: 'P: My day was good. I''m still waiting on that promotion I was
+      supposed to get by now.  :) // My day was great. I finally got that promotion!
+      Now I''m working in upper management.'
+    Position: {x: 13475.429, y: 256}
+  - NodeGUID: 742b2dc7-38b7-4dae-bf8c-eea3357d7304
+    DialogueText: 'P: Okk, finee. :)'
+    Position: {x: 13444.571, y: 117.71428}
+  - NodeGUID: 12fdf1f5-2402-4e65-ad9f-6407bde60542
+    DialogueText: 'Y: [+1] I''m being serious. How was your day? I genuinely care.'
+    Position: {x: 13403.429, y: -9.142858}
+  - NodeGUID: ea411142-20f2-443d-a61b-d253f037a3f1
+    DialogueText: 'Y: What, how is that good? You deserve that promotion // [-1]
+      What, how is that good? You don''t deserve that promotion'
+    Position: {x: 14649.715, y: 6.285715}
+  - NodeGUID: 2cc6f96e-553a-47c0-a138-3910c1b569f5
+    DialogueText: 'Y: [+1] Really? How have you not gotten it yet? You should be
+      at the top of that list! // Omg really! Congrats, honey! I knew you''d be able
+      to do it. You''re one of their top employers.'
+    Position: {x: 14666.286, y: 261.7143}
+  - NodeGUID: 698cd769-5cb4-407d-bc07-595a1d291c4e
+    DialogueText: 'Y: [+1] Good night'
+    Position: {x: 17254.285, y: 104}
+  - NodeGUID: e8549d1e-92f9-434a-9d8d-610913c42f84
+    DialogueText: 'Y: [-1] Night'
+    Position: {x: 17254.285, y: 249.7143}
   - NodeGUID: 8365ecd7-f973-4600-a5b5-e00722d32b80
     DialogueText: 'Y: [+2] Good night :)'
-    Position: {x: 16824.572, y: -26.285715}
+    Position: {x: 17254.285, y: -26.285715}
+  - NodeGUID: 7b47bf69-385a-4ba4-9cdf-8605c0bb71a4
+    DialogueText: 'P: Thank you so much, sweetie! It was extremely competitive, but
+      I pushed through! Can''t wait to see where this takes us! Anyways, I''m beat.
+      I''ll talk to you tomorrow. Good night :)'
+    Position: {x: 15908.571, y: 213.71428}
+  - NodeGUID: 6fc738f5-238a-4f46-ba11-41ee53910cbe
+    DialogueText: 'P: Aw thanks sweetie! I''m sure I''ll get it next time :) // What
+      the hell is the matter with you? You know what, I''m exhausted. I''m just heading
+      to sleep. Night'
+    Position: {x: 15908.571, y: 6.285715}
   ExposedProperties: []
   CommentBlockData: []

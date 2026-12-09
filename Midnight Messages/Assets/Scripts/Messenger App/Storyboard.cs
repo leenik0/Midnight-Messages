@@ -37,10 +37,15 @@ public class Storyboard : MonoBehaviour
     //////////////////////////////////////////////////////////////////////
     //////////////////////////////////////////////////////////////////////
 
+
+
     TextMessage rootMessage;
     TextMessage lastSentMessage;
     
     [SerializeField] private DialogueContainer dialogue;
+
+    public bool playerChoosesMessages = false;
+
     private List<TextMessage> messages = new List<TextMessage>();
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -111,7 +116,7 @@ public class Storyboard : MonoBehaviour
         {
             case "P: ": // partner indicator
                         //Debug.Log("Partner: " + s.Substring(3));
-                newMessage = new PartnerMessage(textTokens[2]);
+                newMessage = new PartnerMessage(textTokens[2], textTokens[4]);
                 messages.Add(newMessage);
                 break;
             case "Y: ": // player indicator
@@ -267,7 +272,16 @@ public class Storyboard : MonoBehaviour
                     break;
 
                 case PlayerMessage:
-                    receiveOptions.Add(nextMessage);
+                    if(playerChoosesMessages)
+                    {
+                        receiveOptions.Add(nextMessage);
+                    }
+                    else
+                    {
+                        lastSentMessage = nextMessage;
+                        MessageManager.Instance.SendTextMessage(nextMessage);
+                    }
+
                     break;
 
 

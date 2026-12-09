@@ -31,7 +31,7 @@ public class SentMessage : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if(((RectTransform)transform).rect.height == 0)
+        if(((RectTransform)transform).rect.height != ((RectTransform)imageComp.transform).rect.height)
             ((RectTransform)transform).sizeDelta = new Vector2(0.1f, ((RectTransform)imageComp.transform).rect.height);
     }
 
@@ -100,4 +100,53 @@ public class SentMessage : MonoBehaviour
 
     public TextMessage GetMessage()
     { return message; }
+
+    // updates the message
+    public void RevealMessage()
+    {
+        if (message.GetType() == typeof(PlayerMessage))
+        {
+            PlayerMessage castMessage = message as PlayerMessage;
+
+            if(!(castMessage.messageBodyRevealed == null || castMessage.messageBody == ""))
+            {
+                string text = castMessage.messageBodyRevealed;
+                if (castMessage.messageBodyRevealed.Contains("(FAILURE)"))
+                {
+                    text = text.Remove(text.IndexOf("(FAILURE)"), "(FAILURE)".Length);
+                }
+                textComp.text = text;
+
+            }
+        }
+        else if(message.GetType() == typeof(PartnerMessage))
+        {
+            PartnerMessage castMessage = message as PartnerMessage;
+
+            if (!(castMessage.messageBodyRevealed == null || castMessage.messageBody == ""))
+            {
+                string text = castMessage.messageBodyRevealed;
+                if (castMessage.messageBodyRevealed.Contains("(FAILURE)"))
+                {
+                    text = text.Remove(text.IndexOf("(FAILURE)"), "(FAILURE)".Length);
+                }
+                textComp.text = text;
+
+            }
+        }
+        
+        textComp.ForceMeshUpdate();
+
+        RectTransform imageRectTransform = imageComp.rectTransform;
+        if (textComp.textInfo.lineCount == 1)
+        {
+            //    // make it so the width shrinks if the message is short
+            imageRectTransform.sizeDelta = new Vector2((textComp.textBounds.size.x + textComp.textBounds.size.x * 0.1f), imageRectTransform.rect.height);
+            textComp.rectTransform.sizeDelta = new Vector2((textComp.textBounds.size.x), textComp.rectTransform.rect.height);
+            //imageRectTransform.sizeDelta = new Vector2((textComp.text.Length + 2) / imageRectTransform.rect.width, imageRectTransform.rect.height);
+        }
+
+        ((RectTransform)transform).sizeDelta = new Vector2(0.1f, imageRectTransform.rect.height);
+
+    }
 }

@@ -108,6 +108,22 @@ public class MessageManager : MonoBehaviour
         SendTextMessage(null);
     }
 
+    public void RevealMessages()
+    {
+        Debug.Log("Child Count:" + scrollContent.transform.childCount);
+        for(int i = 0; i < scrollContent.transform.childCount; ++i)
+        {
+            SentMessage child = scrollContent.transform.GetChild(i).GetComponent<SentMessage>();
+            Debug.Log("Child Found: " + child);
+            if(child != null)
+            {
+                child.RevealMessage();
+                Debug.Log("Revealed in Message Manager");
+            }
+        }
+    }
+
+
     public void SendDebugMessages()
     {
         SendTextMessage(new PlayerMessage("September 30th, 1998"));

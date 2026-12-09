@@ -116,7 +116,7 @@ public class Storyboard : MonoBehaviour
         {
             case "P: ": // partner indicator
                         //Debug.Log("Partner: " + s.Substring(3));
-                newMessage = new PartnerMessage(textTokens[2]);
+                newMessage = new PartnerMessage(textTokens[2], textTokens[4]);
                 messages.Add(newMessage);
                 break;
             case "Y: ": // player indicator

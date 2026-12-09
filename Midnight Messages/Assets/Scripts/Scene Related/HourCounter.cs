@@ -9,6 +9,22 @@ public class HourCounter : MonoBehaviour
     public TMP_Text clockText;
     public ExhaustionMeter exhaustionMeter;
 
+    public GameObject sleepButton;
+
+    public static HourCounter Instance { get; private set; }
+    void Awake()
+    {
+        if (!(Instance == null || Instance == this))
+        {
+            Destroy(this);
+            Debug.LogWarning("HourCounter Instance Destroyed");
+        }
+        Instance = this;
+    }
+
+
+
+    private bool isPlaying = true;
     private float timer = 0f;
 
     void Start()
@@ -18,6 +34,13 @@ public class HourCounter : MonoBehaviour
 
     void Update()
     {
+        if(sleepButton && (0 <= hour && hour <= 21) && sleepButton.activeSelf == false)
+        {
+            sleepButton.SetActive(true);
+        }
+
+        if(isPlaying == false) { return; }
+
         timer += Time.deltaTime;
 
         if (timer >= secondsPerHour)
@@ -48,5 +71,21 @@ public class HourCounter : MonoBehaviour
     public int getHoursPassed()
     {
         return hoursPassed;
+    }
+
+    public void SetTime(int hour)
+    {
+        this.hour = hour % 24;
+        UpdateClockUI();
+    }
+
+    public void Pause()
+    {
+        isPlaying = false;
+    }
+
+    public void Play()
+    {
+        isPlaying = true;
     }
 }

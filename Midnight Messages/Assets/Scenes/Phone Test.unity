@@ -11187,7 +11187,7 @@ GameObject:
   - component: {fileID: 1008118594}
   - component: {fileID: 1008118593}
   m_Layer: 0
-  m_Name: Month + Day Labels
+  m_Name: TitleLabel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -17351,7 +17351,7 @@ GameObject:
   - component: {fileID: 1549285792}
   - component: {fileID: 1549285791}
   m_Layer: 5
-  m_Name: Calendar
+  m_Name: CalendarIcon
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

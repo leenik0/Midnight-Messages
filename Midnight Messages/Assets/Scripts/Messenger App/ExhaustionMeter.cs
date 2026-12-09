@@ -15,9 +15,4 @@ public class ExhaustionMeter : ScriptableObject
     {
         exhaustionStatus += val;
     }
-
-    public void setExhaustion(int val)
-    {
-        exhaustionStatus = val;
-    }
 }

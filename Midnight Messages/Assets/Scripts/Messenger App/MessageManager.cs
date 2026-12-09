@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 // a class that manages adding messages to the viewport and the dialogue selection bar
@@ -7,6 +6,7 @@ public class MessageManager : MonoBehaviour
 {
     // Implements the Singleton Pattern
     public static MessageManager Instance { get; private set; }
+    public RelationshipBehavior relationshipBehavior;
     void Awake()
     {
         if (!(Instance == null || Instance == this))
@@ -46,24 +46,16 @@ public class MessageManager : MonoBehaviour
     public Color playerMessageColor = Color.lightBlue;
     public Color partnerMessageColor = Color.lightGray;
 
-    [Header("Meters Values")]
-    public ExhaustionMeter exhaustionMeter;
-    public int exhaustionThreshold = 4;
-    public RelationshipBehavior relationshipBehavior;
-
-    private int numChildrenWhenExhausted = -1; // 
-
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Update()
+    void Start()
     {
-        if(numChildrenWhenExhausted == -1)
-        {
-            if(exhaustionMeter && exhaustionMeter.getStatus() >= exhaustionThreshold)
-            {
-                numChildrenWhenExhausted = scrollContent.transform.childCount - 1;
-            }
-        }
+
     }
+
+    //public void GiveOptions(PlayerMessage[] options)
+    //{
+    //    DialogueSelector.Instance.ReceiveOptions(options);
+    //}
 
     public void SendTextMessage(TextMessage message, bool align = true)
     {
@@ -110,37 +102,20 @@ public class MessageManager : MonoBehaviour
 
     }
 
-    public void RevealMessages(int index)
+    // Alternate Debug Tool
+    public void Click()
     {
-        if(index < 0) { index = scrollContent.transform.childCount; }
-        //Debug.Log("Child Count:" + scrollContent.transform.childCount);
-        for(int i = index; i < scrollContent.transform.childCount; ++i)
-        {
-            SentMessage child = scrollContent.transform.GetChild(i).GetComponent<SentMessage>();
-            Debug.Log("Child Found: " + child);
-            if(child != null)
-            {
-                child.RevealMessage();
-                Debug.Log("Revealed in Message Manager");
-            }
-        }
+        SendTextMessage(null);
     }
 
-    public void Sleep()
+    public void SendDebugMessages()
     {
-        RevealMessages(numChildrenWhenExhausted);
-        if(DialogueSelector.Instance)
-            DialogueSelector.Instance.ClearOptions();
-        HourCounter.Instance.Pause();
-        HourCounter.Instance.SetTime(8);
-        exhaustionMeter.adjustExhaustion(-4);
-    }
+        SendTextMessage(new PlayerMessage("September 30th, 1998"));
 
-    void Start()
-    {
-        if(SceneManager.GetActiveScene().buildIndex == 1)
-        {
-            exhaustionMeter.setExhaustion(0);
-        }
+        SendTextMessage(new PartnerMessage("It's a day I'll never forget..."));
+
+        SendTextMessage(new PlayerMessage("The cop inside me died that day."));
+
+        SendTextMessage(new PartnerMessage("And that night, Raccoon City was wiped out. Thanks to the bioweapons created by Umbrella."));
     }
 }

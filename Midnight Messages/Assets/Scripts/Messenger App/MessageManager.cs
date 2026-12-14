@@ -137,13 +137,29 @@ public class MessageManager : MonoBehaviour
         HourCounter.Instance.Pause();
         HourCounter.Instance.SetTime(8);
         exhaustionMeter.adjustExhaustion(-4);
+        relationshipBehavior.alterStatusValue(-2);
+
+        PlayerPrefs.SetInt("relationship", relationshipBehavior.getStatus());
+        PlayerPrefs.SetInt("exhaustion", exhaustionMeter.getStatus());
     }
 
     void Start()
     {
-        if (exhaustionMeter && SceneManager.GetActiveScene().buildIndex == 1)
+        if(SceneManager.GetActiveScene().buildIndex == 1)
         {
-            exhaustionMeter.setExhaustion(0);
+            PlayerPrefs.SetInt("relationship", 0);
+            PlayerPrefs.SetInt("exhaustion", 0);
+        }
+
+
+        if (exhaustionMeter && PlayerPrefs.HasKey("exhaustion"))
+        {
+            exhaustionMeter.setExhaustion(PlayerPrefs.GetInt("exhaustion"));
+        }
+
+        if (relationshipBehavior && PlayerPrefs.HasKey("relationship"))
+        {
+            relationshipBehavior.setStatusValue(PlayerPrefs.GetInt("relationship"));
         }
     }
 

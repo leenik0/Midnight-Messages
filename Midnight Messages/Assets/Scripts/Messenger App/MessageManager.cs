@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
@@ -81,6 +82,24 @@ public class MessageManager : MonoBehaviour
             message.SetMessageBody("Message Failed to Send");
         }
 
+        if (message.messageBody.Contains("(R<0)"))
+        {
+            if(relationshipBehavior.getStatus() < 0)
+            {
+                message.SetMessageBody(message.messageBody.Remove(message.messageBody.IndexOf("(R<0)"), "(R<0)".Length));
+                EndGame();
+                return;
+            }
+            else
+            {
+                foreach(TextMessage mess in message.nextMessages)
+                {
+                    SendTextMessage(mess, true);
+                }
+                return;
+            }
+        }
+
         SentMessage sentMessage;
         switch (message)
         {
@@ -129,8 +148,12 @@ public class MessageManager : MonoBehaviour
         }
     }
 
+    private bool gameOver = false;
+
     public void Sleep()
     {
+        if(gameOver) { return; }
+
         RevealMessages(numChildrenWhenExhausted);
         if(DialogueSelector.Instance)
             DialogueSelector.Instance.ClearOptions();
@@ -142,6 +165,23 @@ public class MessageManager : MonoBehaviour
         PlayerPrefs.SetInt("relationship", relationshipBehavior.getStatus());
         PlayerPrefs.SetInt("exhaustion", exhaustionMeter.getStatus());
     }
+
+    public void EndGame()
+    {
+        gameOver = true;
+        PlayerPrefs.SetInt("relationship", relationshipBehavior.getStatus());
+        PlayerPrefs.SetInt("exhaustion", exhaustionMeter.getStatus());
+
+        StartCoroutine(GoToEndScene());
+    }
+
+
+    IEnumerator GoToEndScene()
+    {
+        yield return new WaitForSeconds(10);
+        SceneTools.Instance.LoadScene("End Scene");
+    }
+
 
     void Start()
     {

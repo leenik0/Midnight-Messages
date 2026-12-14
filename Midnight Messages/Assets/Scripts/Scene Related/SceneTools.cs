@@ -24,6 +24,11 @@ public class SceneTools : MonoBehaviour
     {
         SceneManager.LoadScene(index);
     }
+    
+    public void LoadScene(string name)
+    {
+        SceneManager.LoadScene(name);
+    }
 
     public void LoadNextScene()
     {

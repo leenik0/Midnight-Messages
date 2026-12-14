@@ -88,14 +88,12 @@ public class MessageManager : MonoBehaviour
             {
                 message.SetMessageBody(message.messageBody.Remove(message.messageBody.IndexOf("(R<0)"), "(R<0)".Length));
                 EndGame();
-                return;
+
+                Debug.Log("Relationship is bad, end game");
             }
             else
             {
-                foreach(TextMessage mess in message.nextMessages)
-                {
-                    SendTextMessage(mess, true);
-                }
+                Debug.Log("Relationship is good, continue game");
                 return;
             }
         }
@@ -148,7 +146,7 @@ public class MessageManager : MonoBehaviour
         }
     }
 
-    private bool gameOver = false;
+    public bool gameOver = false;
 
     public void Sleep()
     {

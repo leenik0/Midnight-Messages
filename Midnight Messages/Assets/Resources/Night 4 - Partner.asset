@@ -52,16 +52,16 @@ MonoBehaviour:
   DialogueNodeData:
   - NodeGUID: 06746c8e-0f30-455f-b2a6-121791d75d70
     DialogueText: 'Y: Happy Birthday! Look what I got you. A necklace. ;)'
-    Position: {x: 677.1428, y: 102.28571}
+    Position: {x: 677.1429, y: 102.28571}
   - NodeGUID: 8f5afd2c-6179-489f-8f42-5696db0e5a76
     DialogueText: 'Y: Happy Birthday! Look what I got you. A ring. ;)'
-    Position: {x: 677.1428, y: 229.71428}
+    Position: {x: 677.1429, y: 229.71428}
   - NodeGUID: a4b679ce-2b47-4800-88fd-bf609596f3bf
     DialogueText: 'Y: Happy Birthday! Look what I got you. A bracelet. ;)'
-    Position: {x: 677.1428, y: 345.7143}
+    Position: {x: 677.1429, y: 345.7143}
   - NodeGUID: ed9d66dd-9973-46b8-82ec-51942f19ddff
     DialogueText: 'P: Hey honey, just got home from work :P'
-    Position: {x: 237.7143, y: 200}
+    Position: {x: 237.71428, y: 200}
   - NodeGUID: b2ff787b-b0c9-411c-b1ee-5aa16b3ca65d
     DialogueText: 'P: OH MY GOD! You know just what I wanted! I can''t wait to see
       it. We need to meet right now!'
@@ -79,9 +79,9 @@ MonoBehaviour:
     Position: {x: 1190.8572, y: 345.7143}
   - NodeGUID: 6403a650-9683-4b53-80d5-bedd239bb41c
     DialogueText: 'P: Let''s go out now. I want to see it. :)'
-    Position: {x: 2195.4287, y: 345.7143}
+    Position: {x: 2195.4285, y: 345.7143}
   - NodeGUID: 99166544-af6d-4283-a918-9a1bdfd40eb5
-    DialogueText: 'Y: Ok, I''m heading to you now! :)'
-    Position: {x: 2659.4287, y: 229.71428}
+    DialogueText: 'Y: Ok, I''m heading to you now! :) (END)'
+    Position: {x: 2659.4285, y: 229.71428}
   ExposedProperties: []
   CommentBlockData: []

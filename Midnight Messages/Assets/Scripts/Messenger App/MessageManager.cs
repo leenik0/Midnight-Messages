@@ -97,6 +97,12 @@ public class MessageManager : MonoBehaviour
                 return;
             }
         }
+        
+        if (message.messageBody.Contains("(END)"))
+        {
+            message.SetMessageBody(message.messageBody.Remove(message.messageBody.IndexOf("(END)"), "(END)".Length));
+            EndGame();
+        }
 
         SentMessage sentMessage;
         switch (message)
@@ -170,15 +176,11 @@ public class MessageManager : MonoBehaviour
         PlayerPrefs.SetInt("relationship", relationshipBehavior.getStatus());
         PlayerPrefs.SetInt("exhaustion", exhaustionMeter.getStatus());
 
-        StartCoroutine(GoToEndScene());
+        SceneTools.Instance.EndGame();
     }
 
 
-    IEnumerator GoToEndScene()
-    {
-        yield return new WaitForSeconds(10);
-        SceneTools.Instance.LoadScene("End Scene");
-    }
+    
 
 
     void Start()

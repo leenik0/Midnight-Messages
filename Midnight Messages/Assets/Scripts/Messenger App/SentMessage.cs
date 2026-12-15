@@ -43,6 +43,11 @@ public class SentMessage : MonoBehaviour
         {
             text = text.Remove(text.IndexOf("(FAILURE)"), "(FAILURE)".Length);
         }
+        if (textMessage.messageBody.Contains("(END)"))
+        {
+            text = text.Remove(textMessage.messageBody.IndexOf("(END)"), "(END)".Length);
+        }
+
         textComp.text = text;
 
 

@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using System.Collections;
 
 public class SceneTools : MonoBehaviour
 {
@@ -38,5 +39,17 @@ public class SceneTools : MonoBehaviour
     public void ReloadScene()
     {
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+    }
+
+
+    public void EndGame()
+    {
+        StartCoroutine(GoToEndScene());
+    }
+
+    IEnumerator GoToEndScene()
+    {
+        yield return new WaitForSeconds(10);
+        LoadScene("End Scene");
     }
 }

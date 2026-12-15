@@ -9,8 +9,17 @@ EditorBuildSettings:
     path: Assets/Scenes/Main Menu.unity
     guid: 99c9720ab356a0642a771bea13969a05
   - enabled: 1
-    path: Assets/Scenes/Phone Test.unity
-    guid: 06fc5118fdcfd614cabf6cdb218b3cef
+    path: Assets/Scenes/Night 1.unity
+    guid: 4ba968afeb9466d4a91e05733398604a
+  - enabled: 1
+    path: Assets/Scenes/Night 2.unity
+    guid: 4eae352858a9e034abbb31dae1d8255a
+  - enabled: 1
+    path: Assets/Scenes/Night 3.unity
+    guid: 045ddd364fead0949ac115279b0e543c
+  - enabled: 1
+    path: Assets/Scenes/Night 4.unity
+    guid: 4968066432e5bfb4b979df5c605776db
   - enabled: 1
     path: Assets/Scenes/End Scene.unity
     guid: 3f987ed4ed31c7a4081296d22465df31

@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
@@ -81,6 +82,28 @@ public class MessageManager : MonoBehaviour
             message.SetMessageBody("Message Failed to Send");
         }
 
+        if (message.messageBody.Contains("(R<0)"))
+        {
+            if(relationshipBehavior.getStatus() < 0)
+            {
+                message.SetMessageBody(message.messageBody.Remove(message.messageBody.IndexOf("(R<0)"), "(R<0)".Length));
+                EndGame();
+
+                Debug.Log("Relationship is bad, end game");
+            }
+            else
+            {
+                Debug.Log("Relationship is good, continue game");
+                return;
+            }
+        }
+        
+        if (message.messageBody.Contains("(END)"))
+        {
+            message.SetMessageBody(message.messageBody.Remove(message.messageBody.IndexOf("(END)"), "(END)".Length));
+            EndGame();
+        }
+
         SentMessage sentMessage;
         switch (message)
         {
@@ -129,21 +152,54 @@ public class MessageManager : MonoBehaviour
         }
     }
 
+    public bool gameOver = false;
+
     public void Sleep()
     {
+        if(gameOver) { return; }
+
         RevealMessages(numChildrenWhenExhausted);
         if(DialogueSelector.Instance)
             DialogueSelector.Instance.ClearOptions();
         HourCounter.Instance.Pause();
         HourCounter.Instance.SetTime(8);
         exhaustionMeter.adjustExhaustion(-4);
+        relationshipBehavior.alterStatusValue(-2);
+
+        PlayerPrefs.SetInt("relationship", relationshipBehavior.getStatus());
+        PlayerPrefs.SetInt("exhaustion", exhaustionMeter.getStatus());
     }
+
+    public void EndGame()
+    {
+        gameOver = true;
+        PlayerPrefs.SetInt("relationship", relationshipBehavior.getStatus());
+        PlayerPrefs.SetInt("exhaustion", exhaustionMeter.getStatus());
+
+        SceneTools.Instance.EndGame();
+    }
+
+
+    
+
 
     void Start()
     {
-        if (exhaustionMeter && SceneManager.GetActiveScene().buildIndex == 1)
+        if(SceneManager.GetActiveScene().buildIndex == 1)
         {
-            exhaustionMeter.setExhaustion(0);
+            PlayerPrefs.SetInt("relationship", 0);
+            PlayerPrefs.SetInt("exhaustion", 0);
+        }
+
+
+        if (exhaustionMeter && PlayerPrefs.HasKey("exhaustion"))
+        {
+            exhaustionMeter.setExhaustion(PlayerPrefs.GetInt("exhaustion"));
+        }
+
+        if (relationshipBehavior && PlayerPrefs.HasKey("relationship"))
+        {
+            relationshipBehavior.setStatusValue(PlayerPrefs.GetInt("relationship"));
         }
     }
 

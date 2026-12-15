@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78b3fd9154634ebdb8c8a48960b9a16a, type: 3}
+  m_Name: Night 4 - Partner
+  m_EditorClassIdentifier: Runtime::Subtegral.DialogueSystem.DataContainers.DialogueContainer
+  NodeLinks:
+  - BaseNodeGUID: f3085ad3-d0ca-4814-89df-a728281ae147
+    PortName: Next
+    TargetNodeGUID: ed9d66dd-9973-46b8-82ec-51942f19ddff
+  - BaseNodeGUID: 06746c8e-0f30-455f-b2a6-121791d75d70
+    PortName: Option 1
+    TargetNodeGUID: b2ff787b-b0c9-411c-b1ee-5aa16b3ca65d
+  - BaseNodeGUID: 8f5afd2c-6179-489f-8f42-5696db0e5a76
+    PortName: Option 1
+    TargetNodeGUID: 9f088599-8fdc-487b-9c09-67176adfba51
+  - BaseNodeGUID: a4b679ce-2b47-4800-88fd-bf609596f3bf
+    PortName: Option 1
+    TargetNodeGUID: e7fbfd5f-2877-49f5-9367-5dd3f8ec36d6
+  - BaseNodeGUID: ed9d66dd-9973-46b8-82ec-51942f19ddff
+    PortName: Option 3
+    TargetNodeGUID: a4b679ce-2b47-4800-88fd-bf609596f3bf
+  - BaseNodeGUID: ed9d66dd-9973-46b8-82ec-51942f19ddff
+    PortName: Option 1
+    TargetNodeGUID: 06746c8e-0f30-455f-b2a6-121791d75d70
+  - BaseNodeGUID: ed9d66dd-9973-46b8-82ec-51942f19ddff
+    PortName: Option 2
+    TargetNodeGUID: 8f5afd2c-6179-489f-8f42-5696db0e5a76
+  - BaseNodeGUID: b2ff787b-b0c9-411c-b1ee-5aa16b3ca65d
+    PortName: Option 1
+    TargetNodeGUID: 99166544-af6d-4283-a918-9a1bdfd40eb5
+  - BaseNodeGUID: 9f088599-8fdc-487b-9c09-67176adfba51
+    PortName: Option 1
+    TargetNodeGUID: 7280888c-0ead-49b8-972a-3791f148f491
+  - BaseNodeGUID: 7280888c-0ead-49b8-972a-3791f148f491
+    PortName: Option 1
+    TargetNodeGUID: 99166544-af6d-4283-a918-9a1bdfd40eb5
+  - BaseNodeGUID: e7fbfd5f-2877-49f5-9367-5dd3f8ec36d6
+    PortName: Option 1
+    TargetNodeGUID: 6403a650-9683-4b53-80d5-bedd239bb41c
+  - BaseNodeGUID: 6403a650-9683-4b53-80d5-bedd239bb41c
+    PortName: Option 1
+    TargetNodeGUID: 99166544-af6d-4283-a918-9a1bdfd40eb5
+  DialogueNodeData:
+  - NodeGUID: 06746c8e-0f30-455f-b2a6-121791d75d70
+    DialogueText: 'Y: Happy Birthday! Look what I got you. A necklace. ;)'
+    Position: {x: 677.1429, y: 102.28571}
+  - NodeGUID: 8f5afd2c-6179-489f-8f42-5696db0e5a76
+    DialogueText: 'Y: Happy Birthday! Look what I got you. A ring. ;)'
+    Position: {x: 677.1429, y: 229.71428}
+  - NodeGUID: a4b679ce-2b47-4800-88fd-bf609596f3bf
+    DialogueText: 'Y: Happy Birthday! Look what I got you. A bracelet. ;)'
+    Position: {x: 677.1429, y: 345.7143}
+  - NodeGUID: ed9d66dd-9973-46b8-82ec-51942f19ddff
+    DialogueText: 'P: Hey honey, just got home from work :P'
+    Position: {x: 237.71428, y: 200}
+  - NodeGUID: b2ff787b-b0c9-411c-b1ee-5aa16b3ca65d
+    DialogueText: 'P: OH MY GOD! You know just what I wanted! I can''t wait to see
+      it. We need to meet right now!'
+    Position: {x: 1190.8572, y: 102.28571}
+  - NodeGUID: 9f088599-8fdc-487b-9c09-67176adfba51
+    DialogueText: 'P: Oh, sweetie, thank you. I''m excited to see it. It better not
+      be flashy or the type of ring I think it is tho!'
+    Position: {x: 1190.8572, y: 229.71428}
+  - NodeGUID: 7280888c-0ead-49b8-972a-3791f148f491
+    DialogueText: 'P: We should go and meet now. '
+    Position: {x: 1942.2858, y: 229.71428}
+  - NodeGUID: e7fbfd5f-2877-49f5-9367-5dd3f8ec36d6
+    DialogueText: 'P: Ohh, that''s sweet, but you know I just got a new bracelet
+      a few days ago. I know I''m going to love it, but I was hoping for a new necklace.'
+    Position: {x: 1190.8572, y: 345.7143}
+  - NodeGUID: 6403a650-9683-4b53-80d5-bedd239bb41c
+    DialogueText: 'P: Let''s go out now. I want to see it. :)'
+    Position: {x: 2195.4285, y: 345.7143}
+  - NodeGUID: 99166544-af6d-4283-a918-9a1bdfd40eb5
+    DialogueText: 'Y: Ok, I''m heading to you now! :) (END)'
+    Position: {x: 2659.4285, y: 229.71428}
+  ExposedProperties: []
+  CommentBlockData: []

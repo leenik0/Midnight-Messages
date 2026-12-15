@@ -262,6 +262,9 @@ public class Storyboard : MonoBehaviour
         List<TextMessage> receiveOptions = new();
         foreach (TextMessage nextMessage in lastSentMessage.nextMessages)
         {
+            if(MessageManager.Instance.gameOver) { return; }
+
+
             switch (nextMessage)
             {
                 case PartnerMessage:

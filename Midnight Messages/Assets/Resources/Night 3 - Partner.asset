@@ -1,0 +1,592 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78b3fd9154634ebdb8c8a48960b9a16a, type: 3}
+  m_Name: Night 3 - Partner
+  m_EditorClassIdentifier: Runtime::Subtegral.DialogueSystem.DataContainers.DialogueContainer
+  NodeLinks:
+  - BaseNodeGUID: 7a3238bf-8a7d-41ef-87c3-ef96461eba44
+    PortName: Next
+    TargetNodeGUID: 77f66bcf-eea5-431a-868c-2b7a16a97554
+  - BaseNodeGUID: 77f66bcf-eea5-431a-868c-2b7a16a97554
+    PortName: Option 1
+    TargetNodeGUID: 4ecc834a-b91f-40d5-b412-cd48984664b2
+  - BaseNodeGUID: 77f66bcf-eea5-431a-868c-2b7a16a97554
+    PortName: Option 2
+    TargetNodeGUID: 07a0e9db-fd3a-45c3-9728-2edb198f3e06
+  - BaseNodeGUID: 77f66bcf-eea5-431a-868c-2b7a16a97554
+    PortName: Option 3
+    TargetNodeGUID: 4dc97345-c35e-412f-9f00-c9dce817aad0
+  - BaseNodeGUID: 4ecc834a-b91f-40d5-b412-cd48984664b2
+    PortName: Option 1
+    TargetNodeGUID: 9ab814d4-a1b0-456b-929a-41f19f996e34
+  - BaseNodeGUID: 07a0e9db-fd3a-45c3-9728-2edb198f3e06
+    PortName: Option 1
+    TargetNodeGUID: 907fa6aa-ad05-4140-853f-c8402a742e8b
+  - BaseNodeGUID: 4dc97345-c35e-412f-9f00-c9dce817aad0
+    PortName: Option 1
+    TargetNodeGUID: e4505b3f-bd4c-453c-998f-15b4d652a40c
+  - BaseNodeGUID: e4505b3f-bd4c-453c-998f-15b4d652a40c
+    PortName: Option 1
+    TargetNodeGUID: 0ccf9cbf-7936-4340-9e53-77c18fea8c55
+  - BaseNodeGUID: 907fa6aa-ad05-4140-853f-c8402a742e8b
+    PortName: Option 1
+    TargetNodeGUID: 0ccf9cbf-7936-4340-9e53-77c18fea8c55
+  - BaseNodeGUID: 9ab814d4-a1b0-456b-929a-41f19f996e34
+    PortName: Option 1
+    TargetNodeGUID: 0ccf9cbf-7936-4340-9e53-77c18fea8c55
+  - BaseNodeGUID: 0ccf9cbf-7936-4340-9e53-77c18fea8c55
+    PortName: Option 2
+    TargetNodeGUID: 5464048f-4a1f-4a83-af2a-34c740c74c52
+  - BaseNodeGUID: 0ccf9cbf-7936-4340-9e53-77c18fea8c55
+    PortName: Option 3
+    TargetNodeGUID: 1edb8e8f-7e0c-418d-b72d-a1c23eaa400b
+  - BaseNodeGUID: 0ccf9cbf-7936-4340-9e53-77c18fea8c55
+    PortName: Option 1
+    TargetNodeGUID: d46161d2-cf21-4294-8276-ad6a9f564a5e
+  - BaseNodeGUID: 1edb8e8f-7e0c-418d-b72d-a1c23eaa400b
+    PortName: Option 1
+    TargetNodeGUID: 6ea564d1-b519-43d2-ba4d-0557cc95b019
+  - BaseNodeGUID: 5464048f-4a1f-4a83-af2a-34c740c74c52
+    PortName: Option 1
+    TargetNodeGUID: ab94b317-db5c-46db-aa30-87b62ff9925d
+  - BaseNodeGUID: d46161d2-cf21-4294-8276-ad6a9f564a5e
+    PortName: Option 1
+    TargetNodeGUID: ea44cb79-6f63-4423-98b4-73777928976e
+  - BaseNodeGUID: ab94b317-db5c-46db-aa30-87b62ff9925d
+    PortName: Option 1
+    TargetNodeGUID: 92ccb5b2-d1c1-44a6-9f45-58151f56c11e
+  - BaseNodeGUID: ab94b317-db5c-46db-aa30-87b62ff9925d
+    PortName: Option 2
+    TargetNodeGUID: 9b71cf2d-f24a-4d8f-8513-e4fa0ca2a1e1
+  - BaseNodeGUID: ab94b317-db5c-46db-aa30-87b62ff9925d
+    PortName: Option 3
+    TargetNodeGUID: 403884d5-049e-4f05-9a66-3225aba96774
+  - BaseNodeGUID: ec0a5097-6359-411a-8b90-7cfcd9a2a215
+    PortName: Option 1
+    TargetNodeGUID: 92ccb5b2-d1c1-44a6-9f45-58151f56c11e
+  - BaseNodeGUID: ec0a5097-6359-411a-8b90-7cfcd9a2a215
+    PortName: Option 2
+    TargetNodeGUID: 9b71cf2d-f24a-4d8f-8513-e4fa0ca2a1e1
+  - BaseNodeGUID: ec0a5097-6359-411a-8b90-7cfcd9a2a215
+    PortName: Option 3
+    TargetNodeGUID: 403884d5-049e-4f05-9a66-3225aba96774
+  - BaseNodeGUID: ea44cb79-6f63-4423-98b4-73777928976e
+    PortName: Option 1
+    TargetNodeGUID: ec0a5097-6359-411a-8b90-7cfcd9a2a215
+  - BaseNodeGUID: 6ea564d1-b519-43d2-ba4d-0557cc95b019
+    PortName: Option 1
+    TargetNodeGUID: 92ccb5b2-d1c1-44a6-9f45-58151f56c11e
+  - BaseNodeGUID: 6ea564d1-b519-43d2-ba4d-0557cc95b019
+    PortName: Option 2
+    TargetNodeGUID: 9b71cf2d-f24a-4d8f-8513-e4fa0ca2a1e1
+  - BaseNodeGUID: 6ea564d1-b519-43d2-ba4d-0557cc95b019
+    PortName: Option 3
+    TargetNodeGUID: 403884d5-049e-4f05-9a66-3225aba96774
+  - BaseNodeGUID: 92ccb5b2-d1c1-44a6-9f45-58151f56c11e
+    PortName: Option 1
+    TargetNodeGUID: 5140dee5-333e-4645-96d8-135af5ab3eab
+  - BaseNodeGUID: 9b71cf2d-f24a-4d8f-8513-e4fa0ca2a1e1
+    PortName: Option 1
+    TargetNodeGUID: b0c211ba-a119-4a51-8369-2ca17920cee3
+  - BaseNodeGUID: 403884d5-049e-4f05-9a66-3225aba96774
+    PortName: Option 1
+    TargetNodeGUID: e2d4590d-60b2-454e-bf8a-29672c9f6173
+  - BaseNodeGUID: e2d4590d-60b2-454e-bf8a-29672c9f6173
+    PortName: Option 1
+    TargetNodeGUID: d0d0f534-7231-4f7a-91f4-e9b316c7d649
+  - BaseNodeGUID: 5140dee5-333e-4645-96d8-135af5ab3eab
+    PortName: Option 1
+    TargetNodeGUID: d0d0f534-7231-4f7a-91f4-e9b316c7d649
+  - BaseNodeGUID: b0c211ba-a119-4a51-8369-2ca17920cee3
+    PortName: Option 1
+    TargetNodeGUID: d0d0f534-7231-4f7a-91f4-e9b316c7d649
+  - BaseNodeGUID: d0d0f534-7231-4f7a-91f4-e9b316c7d649
+    PortName: Option 1
+    TargetNodeGUID: 37e58d2b-dcac-49c8-b8be-8f0201f52921
+  - BaseNodeGUID: b1606a47-eba0-4482-84b4-0d4256da0d6a
+    PortName: Option 1
+    TargetNodeGUID: d190475f-8f7b-4410-b49e-ced3caffe4a2
+  - BaseNodeGUID: a914d256-096c-4065-837a-4d7f5536f648
+    PortName: Option 1
+    TargetNodeGUID: aeb5cb4a-a3d1-4b9f-855e-1ab1103cc55f
+  - BaseNodeGUID: 8c2c56a4-af96-4edf-9f56-5c10363a5958
+    PortName: Option 1
+    TargetNodeGUID: eeb365bc-8113-4ad6-9aa5-6ca0b832480b
+  - BaseNodeGUID: 37e58d2b-dcac-49c8-b8be-8f0201f52921
+    PortName: Option 1
+    TargetNodeGUID: b1606a47-eba0-4482-84b4-0d4256da0d6a
+  - BaseNodeGUID: 37e58d2b-dcac-49c8-b8be-8f0201f52921
+    PortName: Option 2
+    TargetNodeGUID: 8c2c56a4-af96-4edf-9f56-5c10363a5958
+  - BaseNodeGUID: 37e58d2b-dcac-49c8-b8be-8f0201f52921
+    PortName: Option 3
+    TargetNodeGUID: a914d256-096c-4065-837a-4d7f5536f648
+  - BaseNodeGUID: d190475f-8f7b-4410-b49e-ced3caffe4a2
+    PortName: Option 1
+    TargetNodeGUID: aeb5cb4a-a3d1-4b9f-855e-1ab1103cc55f
+  - BaseNodeGUID: eeb365bc-8113-4ad6-9aa5-6ca0b832480b
+    PortName: Option 1
+    TargetNodeGUID: aeb5cb4a-a3d1-4b9f-855e-1ab1103cc55f
+  - BaseNodeGUID: aeb5cb4a-a3d1-4b9f-855e-1ab1103cc55f
+    PortName: Option 1
+    TargetNodeGUID: f18d6dbe-7017-4d45-aa57-4455bbb5b291
+  - BaseNodeGUID: aeb5cb4a-a3d1-4b9f-855e-1ab1103cc55f
+    PortName: Option 2
+    TargetNodeGUID: c46e48ec-0a61-4cbf-b3c6-43f21be84262
+  - BaseNodeGUID: c46e48ec-0a61-4cbf-b3c6-43f21be84262
+    PortName: Option 1
+    TargetNodeGUID: 6d702a48-f912-4180-97ad-31c9fe663716
+  - BaseNodeGUID: 6d702a48-f912-4180-97ad-31c9fe663716
+    PortName: Option 1
+    TargetNodeGUID: 0fb3f8c8-8146-40e8-a9c2-ac5f4fb7c65c
+  - BaseNodeGUID: f18d6dbe-7017-4d45-aa57-4455bbb5b291
+    PortName: Option 1
+    TargetNodeGUID: 111d5805-172f-4274-878d-f6e4ad668930
+  - BaseNodeGUID: 0fb3f8c8-8146-40e8-a9c2-ac5f4fb7c65c
+    PortName: Option 1
+    TargetNodeGUID: 1914c070-2607-4bb2-a63d-d107521054da
+  - BaseNodeGUID: 0fb3f8c8-8146-40e8-a9c2-ac5f4fb7c65c
+    PortName: Option 2
+    TargetNodeGUID: 1914c070-2607-4bb2-a63d-d107521054da
+  - BaseNodeGUID: 111d5805-172f-4274-878d-f6e4ad668930
+    PortName: Option 1
+    TargetNodeGUID: 1e3a8453-2c7b-4d57-b2a4-2ade7faa2058
+  - BaseNodeGUID: 1e3a8453-2c7b-4d57-b2a4-2ade7faa2058
+    PortName: Option 1
+    TargetNodeGUID: 8e17454e-0c46-4ec1-a5eb-99d0b87efac2
+  - BaseNodeGUID: 1e3a8453-2c7b-4d57-b2a4-2ade7faa2058
+    PortName: Option 2
+    TargetNodeGUID: 8e17454e-0c46-4ec1-a5eb-99d0b87efac2
+  - BaseNodeGUID: 8e17454e-0c46-4ec1-a5eb-99d0b87efac2
+    PortName: Option 1
+    TargetNodeGUID: 3cfc801b-1c38-4667-b3f7-b79b205eb184
+  - BaseNodeGUID: 3cfc801b-1c38-4667-b3f7-b79b205eb184
+    PortName: Option 1
+    TargetNodeGUID: 8c1c0d50-e674-4cb0-be13-54190b3a3900
+  - BaseNodeGUID: e76b2351-4647-4471-826c-eebf801cffba
+    PortName: Option 1
+    TargetNodeGUID: c37e7ebd-869a-4636-9e83-019f91984562
+  - BaseNodeGUID: e76b2351-4647-4471-826c-eebf801cffba
+    PortName: Option 2
+    TargetNodeGUID: 7e7fe7fb-78e4-468a-9b48-bdec14cf6fc8
+  - BaseNodeGUID: e76b2351-4647-4471-826c-eebf801cffba
+    PortName: Option 3
+    TargetNodeGUID: b08f6a49-4977-47a0-bb05-c53dea9f6a00
+  - BaseNodeGUID: 766a7cc0-fdb8-4949-b577-7bc1a72331a5
+    PortName: Option 1
+    TargetNodeGUID: e76b2351-4647-4471-826c-eebf801cffba
+  - BaseNodeGUID: 1914c070-2607-4bb2-a63d-d107521054da
+    PortName: Option 1
+    TargetNodeGUID: 766a7cc0-fdb8-4949-b577-7bc1a72331a5
+  - BaseNodeGUID: 8c1c0d50-e674-4cb0-be13-54190b3a3900
+    PortName: Option 1
+    TargetNodeGUID: c37e7ebd-869a-4636-9e83-019f91984562
+  - BaseNodeGUID: 8c1c0d50-e674-4cb0-be13-54190b3a3900
+    PortName: Option 2
+    TargetNodeGUID: 7e7fe7fb-78e4-468a-9b48-bdec14cf6fc8
+  - BaseNodeGUID: 8c1c0d50-e674-4cb0-be13-54190b3a3900
+    PortName: Option 3
+    TargetNodeGUID: b08f6a49-4977-47a0-bb05-c53dea9f6a00
+  - BaseNodeGUID: c37e7ebd-869a-4636-9e83-019f91984562
+    PortName: Option 1
+    TargetNodeGUID: 4ab14fd7-3f51-4696-b0be-9e5c24bee56d
+  - BaseNodeGUID: 7e7fe7fb-78e4-468a-9b48-bdec14cf6fc8
+    PortName: Option 1
+    TargetNodeGUID: 8d36f4ac-b63d-4df3-828b-9abbc7be395f
+  - BaseNodeGUID: b9ef3ea1-b9ff-4a5d-86e8-fca64a081f3a
+    PortName: Option 1
+    TargetNodeGUID: a866d179-b8da-4ec6-9697-fcb3968aa622
+  - BaseNodeGUID: fcc71c58-681a-4d2f-9ec9-ea8e1269b9e8
+    PortName: Option 1
+    TargetNodeGUID: d3d5bbce-8e86-4a08-a282-8f87bed58461
+  - BaseNodeGUID: a866d179-b8da-4ec6-9697-fcb3968aa622
+    PortName: Option 1
+    TargetNodeGUID: b9cfdbb6-fbd2-4576-ab64-9b34f5eeb2aa
+  - BaseNodeGUID: eb8b4f72-f1aa-4cdc-8e58-04de2d62b60a
+    PortName: Option 1
+    TargetNodeGUID: a866d179-b8da-4ec6-9697-fcb3968aa622
+  - BaseNodeGUID: 8d36f4ac-b63d-4df3-828b-9abbc7be395f
+    PortName: Option 1
+    TargetNodeGUID: eb8b4f72-f1aa-4cdc-8e58-04de2d62b60a
+  - BaseNodeGUID: 8d36f4ac-b63d-4df3-828b-9abbc7be395f
+    PortName: Option 2
+    TargetNodeGUID: b9ef3ea1-b9ff-4a5d-86e8-fca64a081f3a
+  - BaseNodeGUID: 8d36f4ac-b63d-4df3-828b-9abbc7be395f
+    PortName: Option 3
+    TargetNodeGUID: fcc71c58-681a-4d2f-9ec9-ea8e1269b9e8
+  - BaseNodeGUID: a966dd68-2073-4588-b8d0-1e2e57de775a
+    PortName: Option 1
+    TargetNodeGUID: eb8b4f72-f1aa-4cdc-8e58-04de2d62b60a
+  - BaseNodeGUID: a966dd68-2073-4588-b8d0-1e2e57de775a
+    PortName: Option 2
+    TargetNodeGUID: b9ef3ea1-b9ff-4a5d-86e8-fca64a081f3a
+  - BaseNodeGUID: a966dd68-2073-4588-b8d0-1e2e57de775a
+    PortName: Option 3
+    TargetNodeGUID: fcc71c58-681a-4d2f-9ec9-ea8e1269b9e8
+  - BaseNodeGUID: d8261c12-702a-46f2-87d1-5a95124a4441
+    PortName: Option 1
+    TargetNodeGUID: 5b6670e0-7d10-4149-ac94-e05d07117008
+  - BaseNodeGUID: d8261c12-702a-46f2-87d1-5a95124a4441
+    PortName: Option 2
+    TargetNodeGUID: 88d93721-15a5-4cbd-afc3-d056842ad3fe
+  - BaseNodeGUID: b9cfdbb6-fbd2-4576-ab64-9b34f5eeb2aa
+    PortName: Option 1
+    TargetNodeGUID: d8261c12-702a-46f2-87d1-5a95124a4441
+  - BaseNodeGUID: d3d5bbce-8e86-4a08-a282-8f87bed58461
+    PortName: Option 1
+    TargetNodeGUID: b9cfdbb6-fbd2-4576-ab64-9b34f5eeb2aa
+  - BaseNodeGUID: 4ab14fd7-3f51-4696-b0be-9e5c24bee56d
+    PortName: Option 1
+    TargetNodeGUID: eb8b4f72-f1aa-4cdc-8e58-04de2d62b60a
+  - BaseNodeGUID: 4ab14fd7-3f51-4696-b0be-9e5c24bee56d
+    PortName: Option 2
+    TargetNodeGUID: b9ef3ea1-b9ff-4a5d-86e8-fca64a081f3a
+  - BaseNodeGUID: 4ab14fd7-3f51-4696-b0be-9e5c24bee56d
+    PortName: Option 3
+    TargetNodeGUID: fcc71c58-681a-4d2f-9ec9-ea8e1269b9e8
+  - BaseNodeGUID: b08f6a49-4977-47a0-bb05-c53dea9f6a00
+    PortName: Option 1
+    TargetNodeGUID: a966dd68-2073-4588-b8d0-1e2e57de775a
+  - BaseNodeGUID: 5b6670e0-7d10-4149-ac94-e05d07117008
+    PortName: Option 1
+    TargetNodeGUID: 53ffe2d1-5de3-4ebf-99b3-c0441ae55554
+  - BaseNodeGUID: 88d93721-15a5-4cbd-afc3-d056842ad3fe
+    PortName: Option 1
+    TargetNodeGUID: da888ba8-d84c-4849-b1fd-2f3ca3c3fa44
+  - BaseNodeGUID: da888ba8-d84c-4849-b1fd-2f3ca3c3fa44
+    PortName: Option 1
+    TargetNodeGUID: 87edff48-4773-4162-ad13-3780e8a749da
+  - BaseNodeGUID: 22cda56d-e990-41c2-9e73-bc65c7176e09
+    PortName: Option 1
+    TargetNodeGUID: beef102c-49fc-425a-90b7-09d7ad5c7a11
+  - BaseNodeGUID: d644cfa3-a5a3-46c8-9980-274df9514e32
+    PortName: Option 1
+    TargetNodeGUID: 3e73ae65-ec83-4ea0-9ed6-26da43930c9d
+  - BaseNodeGUID: beef102c-49fc-425a-90b7-09d7ad5c7a11
+    PortName: Option 1
+    TargetNodeGUID: 00707720-0799-467b-8de0-4a6f02da1e51
+  - BaseNodeGUID: 3e73ae65-ec83-4ea0-9ed6-26da43930c9d
+    PortName: Option 1
+    TargetNodeGUID: 00707720-0799-467b-8de0-4a6f02da1e51
+  - BaseNodeGUID: 00707720-0799-467b-8de0-4a6f02da1e51
+    PortName: Option 1
+    TargetNodeGUID: 76c3f4fb-254b-40b4-a94f-b6d16daa36d8
+  - BaseNodeGUID: 76c3f4fb-254b-40b4-a94f-b6d16daa36d8
+    PortName: Option 1
+    TargetNodeGUID: a45727b5-a0b8-49fe-bd00-e59dea9ab5f2
+  - BaseNodeGUID: 481d8ed6-b186-4271-b6e6-91d5340b0d21
+    PortName: Option 1
+    TargetNodeGUID: 422bc41a-6363-41a8-9b3b-eb013cea1977
+  - BaseNodeGUID: 422bc41a-6363-41a8-9b3b-eb013cea1977
+    PortName: Option 1
+    TargetNodeGUID: dd647664-57a9-4160-a322-9b74e5935b1c
+  - BaseNodeGUID: dd647664-57a9-4160-a322-9b74e5935b1c
+    PortName: Option 1
+    TargetNodeGUID: 588c892a-1b3b-45b0-9644-fa1624faea06
+  - BaseNodeGUID: 50cc7b3d-e198-48d2-823c-51630636bd4e
+    PortName: Option 1
+    TargetNodeGUID: 22cda56d-e990-41c2-9e73-bc65c7176e09
+  - BaseNodeGUID: 50cc7b3d-e198-48d2-823c-51630636bd4e
+    PortName: Option 2
+    TargetNodeGUID: d644cfa3-a5a3-46c8-9980-274df9514e32
+  - BaseNodeGUID: 588c892a-1b3b-45b0-9644-fa1624faea06
+    PortName: Option 1
+    TargetNodeGUID: 50cc7b3d-e198-48d2-823c-51630636bd4e
+  - BaseNodeGUID: 87edff48-4773-4162-ad13-3780e8a749da
+    PortName: Option 1
+    TargetNodeGUID: 481d8ed6-b186-4271-b6e6-91d5340b0d21
+  DialogueNodeData:
+  - NodeGUID: 77f66bcf-eea5-431a-868c-2b7a16a97554
+    DialogueText: 'P: Hey baby! How was your day?'
+    Position: {x: 229.7143, y: 229.71428}
+  - NodeGUID: 4ecc834a-b91f-40d5-b412-cd48984664b2
+    DialogueText: "Y: [+1] Besides seeing Evan, after an exponentially long time,
+      after work, and almost getting into trouble with law enforcement\u2026 It's
+      been uneventful. What has gotten you so giddy?"
+    Position: {x: 626.8571, y: 132}
+  - NodeGUID: 07a0e9db-fd3a-45c3-9728-2edb198f3e06
+    DialogueText: 'Y: [-1] Oh, it was just one of the most eventful nights of my
+      life. I got fucking law enforcement on my ass because of Evan. Luckily, we
+      got off the hook, but I was almost in the slammer for the night. Does your
+      day high beat mine?'
+    Position: {x: 626.8571, y: 249.7143}
+  - NodeGUID: 4dc97345-c35e-412f-9f00-c9dce817aad0
+    DialogueText: "Y: [+2] Let me hear about your day. I can tell my story after.
+      It's kinda a long one\u2026"
+    Position: {x: 626.8571, y: 363.42856}
+  - NodeGUID: e4505b3f-bd4c-453c-998f-15b4d652a40c
+    DialogueText: 'P: Oh, how sweet of you.'
+    Position: {x: 2245.1428, y: 363.42856}
+  - NodeGUID: 907fa6aa-ad05-4140-853f-c8402a742e8b
+    DialogueText: 'P: Uh, ok?'
+    Position: {x: 2245.1428, y: 249.7143}
+  - NodeGUID: 9ab814d4-a1b0-456b-929a-41f19f996e34
+    DialogueText: 'P: Oh, uh, I''ll probe more about that after I tell you about
+      my day.'
+    Position: {x: 2245.1428, y: 118.85715}
+  - NodeGUID: 0ccf9cbf-7936-4340-9e53-77c18fea8c55
+    DialogueText: 'P: Anyways, my day turned from a normal day at the office to a
+      manhunt to a celebration.'
+    Position: {x: 2830.8572, y: 249.7143}
+  - NodeGUID: 1edb8e8f-7e0c-418d-b72d-a1c23eaa400b
+    DialogueText: 'Y: Damn, you went through an actual roller coaster.'
+    Position: {x: 3587.4287, y: 381.7143}
+  - NodeGUID: 5464048f-4a1f-4a83-af2a-34c740c74c52
+    DialogueText: 'Y: [-1]  Was the police involved, like my day? :D'
+    Position: {x: 3587.4287, y: 265.7143}
+  - NodeGUID: d46161d2-cf21-4294-8276-ad6a9f564a5e
+    DialogueText: 'Y: Shit, that sounds more fun and eventful than my day actually
+      was. I didn''t think I would be topped.'
+    Position: {x: 3587.4287, y: 137.14285}
+  - NodeGUID: ab94b317-db5c-46db-aa30-87b62ff9925d
+    DialogueText: 'P: No, and I''m glad they weren''t. I don''t usually associate
+      myself with people who are a risk of getting me a record mistakenly. As I was
+      saying, it was like any day at work. I''m just working at the office, crunching
+      numbers, then all of a sudden I''m getting called out and find everyone''s
+      desk vandalized. When just a few hours ago it was perfectly fine.'
+    Position: {x: 4386.2856, y: 265.7143}
+  - NodeGUID: ec0a5097-6359-411a-8b90-7cfcd9a2a215
+    DialogueText: 'P: What happened was, it was like any day at work. I''m just working
+      at the office, crunching numbers, then all of a sudden I''m getting called
+      out and find everyone''s desk vandalized. When just a few hours ago it was
+      perfectly fine.'
+    Position: {x: 4829.1426, y: 137.14285}
+  - NodeGUID: ea44cb79-6f63-4423-98b4-73777928976e
+    DialogueText: 'P: You''re not the only one with an exciting life.'
+    Position: {x: 4386.2856, y: 137.14285}
+  - NodeGUID: 6ea564d1-b519-43d2-ba4d-0557cc95b019
+    DialogueText: 'P: Yeah, it was a big, loopy one, to be exact. As I was saying,
+      it was like any day at work. I''m just working at the office, crunching numbers,
+      then all of a sudden I''m getting called out and find everyone''s desk vandalized.
+      When just a few hours ago it was perfectly fine.'
+    Position: {x: 4386.2856, y: 381.7143}
+  - NodeGUID: 92ccb5b2-d1c1-44a6-9f45-58151f56c11e
+    DialogueText: 'Y: [+1] What? How could that even happen, like every desk? No
+      way everyone was away for that long.'
+    Position: {x: 6634.2856, y: 137.14285}
+  - NodeGUID: 9b71cf2d-f24a-4d8f-8513-e4fa0ca2a1e1
+    DialogueText: 'Y: Wtf? That''s strange.'
+    Position: {x: 6631.428, y: 265.7143}
+  - NodeGUID: 403884d5-049e-4f05-9a66-3225aba96774
+    DialogueText: 'Y: [-1] Huh, weird. But is it as weird as my story with the law?'
+    Position: {x: 6631.428, y: 411.42856}
+  - NodeGUID: e2d4590d-60b2-454e-bf8a-29672c9f6173
+    DialogueText: 'P: Probably not, but close! // CAN YOU LET ME FINISH MY STORY,
+      PLEASE! '
+    Position: {x: 7326.857, y: 411.42856}
+  - NodeGUID: 5140dee5-333e-4645-96d8-135af5ab3eab
+    DialogueText: 'P: Exactly what I was thinking, super strange. '
+    Position: {x: 7413.1426, y: 137.14285}
+  - NodeGUID: b0c211ba-a119-4a51-8369-2ca17920cee3
+    DialogueText: 'P: Yeah, apparently actual Hyenas had entered the office, and
+      after some deliberation, we went to the break room // Exactly what I was thinking,
+      super strange. So, after that, I had questioned everyone, and everyone had
+      said the same thing. They all were in the break room.'
+    Position: {x: 6961.1426, y: 265.7143}
+  - NodeGUID: d0d0f534-7231-4f7a-91f4-e9b316c7d649
+    DialogueText: 'P: So, after that, I had questioned everyone, and everyone had
+      said the same thing.'
+    Position: {x: 8944.571, y: 265.7143}
+  - NodeGUID: b1606a47-eba0-4482-84b4-0d4256da0d6a
+    DialogueText: 'Y: [+1] What? Why the break room? Was some congregation happening?'
+    Position: {x: 10023.429, y: 138.85715}
+  - NodeGUID: a914d256-096c-4065-837a-4d7f5536f648
+    DialogueText: 'Y: Now I am seated.'
+    Position: {x: 10023.429, y: 391.42856}
+  - NodeGUID: 8c2c56a4-af96-4edf-9f56-5c10363a5958
+    DialogueText: 'Y: [-1] Oh no, mutated Hyenas.'
+    Position: {x: 10027.429, y: 265.7143}
+  - NodeGUID: 37e58d2b-dcac-49c8-b8be-8f0201f52921
+    DialogueText: 'P: They all were in the break room.'
+    Position: {x: 9606.286, y: 265.7143}
+  - NodeGUID: d190475f-8f7b-4410-b49e-ced3caffe4a2
+    DialogueText: 'P: That''s what perplexed me the most.'
+    Position: {x: 10724.571, y: 138.85715}
+  - NodeGUID: eeb365bc-8113-4ad6-9aa5-6ca0b832480b
+    DialogueText: 'P: I don''t want to hear about your games again, Hal.'
+    Position: {x: 10724.571, y: 265.7143}
+  - NodeGUID: aeb5cb4a-a3d1-4b9f-855e-1ab1103cc55f
+    DialogueText: 'P: So, after reprimanding a little, before knowing what was going
+      to happen. We entered the break room and then boom! The room was all decorated
+      for my birthday since I''ll have the day off for the next few days! It was
+      so exciting! '
+    Position: {x: 11326.857, y: 342.85715}
+  - NodeGUID: c46e48ec-0a61-4cbf-b3c6-43f21be84262
+    DialogueText: 'Y: [-2] That''s a super funny and cool birthday story. // That''s
+      a super funny and cool birthday story, but it''s definitely not as interesting
+      as my day. '
+    Position: {x: 12923.429, y: 357.7143}
+  - NodeGUID: 6d702a48-f912-4180-97ad-31c9fe663716
+    DialogueText: 'P: I AM SO CLOSE TO BLOCKING YOU! I NEED YOU TO SHUT THE FUCK
+      UP AND LISTEN FOR A SECOND, please!'
+    Position: {x: 13976.571, y: 357.7143}
+  - NodeGUID: f18d6dbe-7017-4d45-aa57-4455bbb5b291
+    DialogueText: 'Y: [+1] Wow, that''s an exciting day. Your office is full of people
+      who are a blast, clearly. Meanwhile, I''m stuck with people like Benny. '
+    Position: {x: 12923.429, y: 236.57144}
+  - NodeGUID: 0fb3f8c8-8146-40e8-a9c2-ac5f4fb7c65c
+    DialogueText: 'P: Anyways, as I was saying, they even all pitched in to get me
+      something. They got me a new bracelet // Anyways, as I was saying, they even
+      all pitched in to get me something. They know I like something shiny, but not
+      too flashy, so they got me a new bracelet.'
+    Position: {x: 14764.571, y: 357.7143}
+  - NodeGUID: 111d5805-172f-4274-878d-f6e4ad668930
+    DialogueText: 'P: YES! They even all pitched in to get me something. They got
+      me a new bracelet. // YES! They even all pitched in to get me something. They
+      know I like something shiny, but not too flashy, so they got me a new bracelet. '
+    Position: {x: 14016, y: 236.57144}
+  - NodeGUID: 1e3a8453-2c7b-4d57-b2a4-2ade7faa2058
+    DialogueText: 'P: Hey, don''t say that, you have Susan.'
+    Position: {x: 15460.571, y: 236.57144}
+  - NodeGUID: 8e17454e-0c46-4ec1-a5eb-99d0b87efac2
+    DialogueText: 'Y: [+1] Oh my god, that''s an amazing way to execute a surprise!
+      I''m so happy for you! What type of bracelet is it?'
+    Position: {x: 16708.572, y: 236.57144}
+  - NodeGUID: 3cfc801b-1c38-4667-b3f7-b79b205eb184
+    DialogueText: 'P: Thank youuu! They got me a Whalroski bracelet!'
+    Position: {x: 17544, y: 236.57144}
+  - NodeGUID: e76b2351-4647-4471-826c-eebf801cffba
+    DialogueText: 'P: Let''s just get to your story and end the night soon.'
+    Position: {x: 18024, y: 356.57144}
+  - NodeGUID: 766a7cc0-fdb8-4949-b577-7bc1a72331a5
+    DialogueText: 'P: I don''t care about that. It''s the thought they put into the
+      gift and the execution of the gift. I''m fortunate enough to have them.'
+    Position: {x: 17147.43, y: 356.57144}
+  - NodeGUID: 1914c070-2607-4bb2-a63d-d107521054da
+    DialogueText: 'Y: Pshh I could get something better than that.'
+    Position: {x: 16708.572, y: 356.57144}
+  - NodeGUID: 8c1c0d50-e674-4cb0-be13-54190b3a3900
+    DialogueText: 'P: We can talk about your day now! '
+    Position: {x: 18020, y: 236.57144}
+  - NodeGUID: c37e7ebd-869a-4636-9e83-019f91984562
+    DialogueText: 'Y: [+1] As I had mentioned before, law enforcement were up Evan''s
+      and my ass. It all started when I was driving back home, and I saw Evan getting
+      out of the convenience store near my place. I offered him a ride, and we decided
+      to go hang out at the bar.'
+    Position: {x: 18631.43, y: 188}
+  - NodeGUID: 7e7fe7fb-78e4-468a-9b48-bdec14cf6fc8
+    DialogueText: 'Y: [-2] After that mediocre story, let me set your expectations
+      for this. Law enforcement, Evan, and the bar. Got you hooked now. '
+    Position: {x: 18631.43, y: 300.57144}
+  - NodeGUID: b9ef3ea1-b9ff-4a5d-86e8-fca64a081f3a
+    DialogueText: 'Y: [+1] After some deliberation, we decided to go to the bar near
+      my place and play billiards. We wanted to see which one of us was better since
+      last time we played. Evan decided to enjoy billiards a little differently than
+      I did.'
+    Position: {x: 21885.143, y: 253.7143}
+  - NodeGUID: fcc71c58-681a-4d2f-9ec9-ea8e1269b9e8
+    DialogueText: 'Y: We decided to play some billiards near my place, and I think
+      Evan may have had a little too much  // [-2] We decided to play some billiards
+      near my place, and I think Evan may have had a little too much.  Kinda like
+      you sometimes, so you can see where this is going.'
+    Position: {x: 21881.715, y: 365.7143}
+  - NodeGUID: a866d179-b8da-4ec6-9697-fcb3968aa622
+    DialogueText: 'P: What did Evan do...'
+    Position: {x: 23612.572, y: 253.7143}
+  - NodeGUID: eb8b4f72-f1aa-4cdc-8e58-04de2d62b60a
+    DialogueText: 'Y: [+1] Well, since I was the designated driver, I didn''t drink
+      much, but our plan wasn''t to drink anyhow. We planned to play billiards. Evan
+      seemed to have different plans'
+    Position: {x: 21952, y: 139.42857}
+  - NodeGUID: 8d36f4ac-b63d-4df3-828b-9abbc7be395f
+    DialogueText: 'P: Ok'
+    Position: {x: 21410.857, y: 288.57144}
+  - NodeGUID: a966dd68-2073-4588-b8d0-1e2e57de775a
+    DialogueText: 'P: It''s not a competition, but what happened?'
+    Position: {x: 21407.43, y: 434.2857}
+  - NodeGUID: d8261c12-702a-46f2-87d1-5a95124a4441
+    DialogueText: 'Y: Getting straight to the point, Evan got into a fight.'
+    Position: {x: 24356, y: 302.85715}
+  - NodeGUID: b9cfdbb6-fbd2-4576-ab64-9b34f5eeb2aa
+    DialogueText: 'Y: Give me a second, I''m getting there.'
+    Position: {x: 23989.715, y: 302.85715}
+  - NodeGUID: d3d5bbce-8e86-4a08-a282-8f87bed58461
+    DialogueText: 'P: Ugh. Whatever. Just continue'
+    Position: {x: 23612.572, y: 365.7143}
+  - NodeGUID: 4ab14fd7-3f51-4696-b0be-9e5c24bee56d
+    DialogueText: 'P: Oh my god. What did you guys do at the bar?'
+    Position: {x: 21410.857, y: 142.85715}
+  - NodeGUID: b08f6a49-4977-47a0-bb05-c53dea9f6a00
+    DialogueText: 'Y: I''m not sure if I can top your story, but it all started when
+      I was driving back home, and I saw Evan getting out of the convenience store
+      near my place. I offered him a ride, and we decided to go hang out at the bar.
+      // [-1] I''m sure this''ll top your story, but it all started when I was driving
+      back home, and I saw Evan getting out of the convenience store near my place.
+      I offered him a ride, and we decided to go hang out at the bar.'
+    Position: {x: 18631.43, y: 413.7143}
+  - NodeGUID: 5b6670e0-7d10-4149-ac94-e05d07117008
+    DialogueText: 'P: That''s it, I''m fucking done. All you''ve been doing is degrading
+      me and humiliating me all night and these past few days. We are officially
+      through. This was your last chance with me. No matter how much you supposedly
+      wanted to make this work, and I tried my damnedest, you have put almost no
+      work into our relationship! You''re a nuisance, and I''m blocking you. Have
+      a good life, Hal. (R<0)'
+    Position: {x: 24853.143, y: 156}
+  - NodeGUID: 53ffe2d1-5de3-4ebf-99b3-c0441ae55554
+    DialogueText: 'P: You have been blocked by this user. Messages will not be delivered.'
+    Position: {x: 27286.285, y: 156}
+  - NodeGUID: 88d93721-15a5-4cbd-afc3-d056842ad3fe
+    DialogueText: 'P: Is he ok?'
+    Position: {x: 24853.143, y: 326.85715}
+  - NodeGUID: da888ba8-d84c-4849-b1fd-2f3ca3c3fa44
+    DialogueText: 'Y: Yeah, he''s ok. He just got a few bruises from the old man
+      he tried to knock out for a reason I don''t even have the slightest clue about.'
+    Position: {x: 25065.143, y: 326.85715}
+  - NodeGUID: 22cda56d-e990-41c2-9e73-bc65c7176e09
+    DialogueText: 'Y: Yea, any day associated with you is never boring. :)'
+    Position: {x: 30764, y: 257.14285}
+  - NodeGUID: d644cfa3-a5a3-46c8-9980-274df9514e32
+    DialogueText: 'Y: What day is it tomorrow? Kidding! I''m excited for your special
+      day.'
+    Position: {x: 30764, y: 378.2857}
+  - NodeGUID: beef102c-49fc-425a-90b7-09d7ad5c7a11
+    DialogueText: 'P: I know. ;)'
+    Position: {x: 31336, y: 257.14285}
+  - NodeGUID: 3e73ae65-ec83-4ea0-9ed6-26da43930c9d
+    DialogueText: 'P: I would''ve hated you forever if you''d genuinely forgotten'
+    Position: {x: 31336, y: 384}
+  - NodeGUID: 00707720-0799-467b-8de0-4a6f02da1e51
+    DialogueText: 'P: We should go to sleep now and not wait any further.'
+    Position: {x: 31912, y: 306.2857}
+  - NodeGUID: 76c3f4fb-254b-40b4-a94f-b6d16daa36d8
+    DialogueText: 'P: Goodnight, Love.'
+    Position: {x: 32393.715, y: 306.2857}
+  - NodeGUID: a45727b5-a0b8-49fe-bd00-e59dea9ab5f2
+    DialogueText: 'Y: Goodnight, Love'
+    Position: {x: 32699.43, y: 306.2857}
+  - NodeGUID: 481d8ed6-b186-4271-b6e6-91d5340b0d21
+    DialogueText: 'Y: Then we got to leave after like an hour.'
+    Position: {x: 27450.857, y: 326.85715}
+  - NodeGUID: 422bc41a-6363-41a8-9b3b-eb013cea1977
+    DialogueText: 'P: That''s good, but to be honest, I thought there was going to
+      be more to your story from how you framed it. I had thought you yourself got
+      into trouble. Instead, it''s just Evan.'
+    Position: {x: 27930.285, y: 326.85715}
+  - NodeGUID: dd647664-57a9-4160-a322-9b74e5935b1c
+    DialogueText: 'Y: Yea, that''s fair. Your day takes the cake. All I did was wait
+      for that drunken ogre guard to be clear of anything.'
+    Position: {x: 29083.43, y: 326.85715}
+  - NodeGUID: 50cc7b3d-e198-48d2-823c-51630636bd4e
+    DialogueText: 'P: Wellll, surely your day tomorrow won''t be boring.'
+    Position: {x: 30263.43, y: 326.85715}
+  - NodeGUID: 588c892a-1b3b-45b0-9644-fa1624faea06
+    DialogueText: 'Y: My day was boring, holy shit.'
+    Position: {x: 29876.572, y: 326.85715}
+  - NodeGUID: 87edff48-4773-4162-ad13-3780e8a749da
+    DialogueText: 'Y: All I know is we had to get out of there. Unfortunately, police
+      were called. The fortunate part is Evan never actually fought him, and the
+      old man decided not to press charges. Evan did get a ticket, though.'
+    Position: {x: 26075.43, y: 326.85715}
+  ExposedProperties:
+  - PropertyName: New String
+    PropertyValue: New Value
+  CommentBlockData: []

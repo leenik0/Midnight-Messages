@@ -1,3 +1,4 @@
+using UnityEditor.AdaptivePerformance.Editor;
 using UnityEngine;
 
 [CreateAssetMenu(menuName = "Game Data/Relationship Meter")]
@@ -14,5 +15,10 @@ public class RelationshipBehavior : ScriptableObject
     {
         Debug.Log("status increased by" + val);
         relationshipStatus += val;
+    }
+
+    public void setStatusValue(int val)
+    {
+        relationshipStatus = val;
     }
 }

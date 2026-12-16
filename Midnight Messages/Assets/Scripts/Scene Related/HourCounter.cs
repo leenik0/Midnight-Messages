@@ -1,5 +1,6 @@
 using TMPro;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class HourCounter : MonoBehaviour
 {
@@ -8,8 +9,10 @@ public class HourCounter : MonoBehaviour
     public float secondsPerHour = 60f;
     public TMP_Text clockText;
     public ExhaustionMeter exhaustionMeter;
+    public RelationshipBehavior relationshipBehavior;
 
     public GameObject sleepButton;
+    public MessageManager messageManager;
 
     public static HourCounter Instance { get; private set; }
     void Awake()
@@ -28,6 +31,22 @@ public class HourCounter : MonoBehaviour
     void Start()
     {
         UpdateClockUI();
+        if (SceneManager.GetActiveScene().buildIndex == 1)
+        {
+            PlayerPrefs.SetInt("relationship", 0);
+            PlayerPrefs.SetInt("exhaustion", 0);
+        }
+
+
+        if (exhaustionMeter && PlayerPrefs.HasKey("exhaustion"))
+        {
+            exhaustionMeter.setExhaustion(PlayerPrefs.GetInt("exhaustion"));
+        }
+
+        if (relationshipBehavior && PlayerPrefs.HasKey("relationship"))
+        {
+            relationshipBehavior.setStatusValue(PlayerPrefs.GetInt("relationship"));
+        }
     }
 
     void Update()
@@ -85,5 +104,23 @@ public class HourCounter : MonoBehaviour
     public void Play()
     {
         isPlaying = true;
+    }
+
+    public void Sleep()
+    {
+        if(messageManager.gameOver)
+        {
+            return;
+        }
+        messageManager.Sleep();
+        if (DialogueSelector.Instance)
+            DialogueSelector.Instance.ClearOptions();
+        Pause();
+        SetTime(8);
+        exhaustionMeter.adjustExhaustion(-4);
+        relationshipBehavior.alterStatusValue(-2);
+
+        PlayerPrefs.SetInt("relationship", relationshipBehavior.getStatus());
+        PlayerPrefs.SetInt("exhaustion", exhaustionMeter.getStatus());
     }
 }

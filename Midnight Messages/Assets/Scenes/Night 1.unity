@@ -14349,8 +14349,8 @@ MonoBehaviour:
   targetIntensity: 0
   adjustSpeed: 2
   pulseEffect: 0
-  pulseSpeed: 3
-  minPulseIntensity: 0.2
+  pulseSpeed: 1
+  minPulseIntensity: 2
 --- !u!4 &870414034
 Transform:
   m_ObjectHideFlags: 0
@@ -27245,8 +27245,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 850210076}
-        m_TargetAssemblyTypeName: MessageManager, Assembly-CSharp
+      - m_Target: {fileID: 1857486449}
+        m_TargetAssemblyTypeName: HourCounter, Assembly-CSharp
         m_MethodName: Sleep
         m_Mode: 1
         m_Arguments:
@@ -28712,73 +28712,28 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: da1c7db6177c25842a67fda989129865, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CalendarDay
---- !u!1 &1857486446
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1857486448}
-  - component: {fileID: 1857486447}
-  - component: {fileID: 1857486449}
-  m_Layer: 0
-  m_Name: App Manager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1857486447
+--- !u!114 &1857486447 stripped
 MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
+  m_CorrespondingSourceObject: {fileID: 4493568326062834214, guid: 2825a204000529a4faf41cdf392c806f, type: 3}
+  m_PrefabInstance: {fileID: 6804429411095470192}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1857486446}
+  m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ea07403696540ea43aaf47ae32f1af47, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButtonBehavior
-  screens:
-  - {fileID: 2099284441}
-  - {fileID: 1362004605}
-  - {fileID: 597672355}
-  mainScreen: {fileID: 101358531}
---- !u!4 &1857486448
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1857486446}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 474.65387, y: -0.00001, z: 281.26157}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1857486449
+--- !u!114 &1857486449 stripped
 MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
+  m_CorrespondingSourceObject: {fileID: 65809061594204527, guid: 2825a204000529a4faf41cdf392c806f, type: 3}
+  m_PrefabInstance: {fileID: 6804429411095470192}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1857486446}
+  m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 85a61aca61af82643a771a8999a3b1e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HourCounter
-  hour: 21
-  secondsPerHour: 60
-  clockText: {fileID: 1827729435}
-  exhaustionMeter: {fileID: 11400000, guid: 0a2a90d86cc8e7943b1bb8d6572375c4, type: 2}
-  sleepButton: {fileID: 0}
 --- !u!1 &1869106382
 GameObject:
   m_ObjectHideFlags: 0
@@ -32979,6 +32934,91 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
+--- !u!1001 &6804429411095470192
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 65809061594204527, guid: 2825a204000529a4faf41cdf392c806f, type: 3}
+      propertyPath: clockText
+      value: 
+      objectReference: {fileID: 1827729435}
+    - target: {fileID: 65809061594204527, guid: 2825a204000529a4faf41cdf392c806f, type: 3}
+      propertyPath: sleepButton
+      value: 
+      objectReference: {fileID: 1786320241}
+    - target: {fileID: 65809061594204527, guid: 2825a204000529a4faf41cdf392c806f, type: 3}
+      propertyPath: messageManager
+      value: 
+      objectReference: {fileID: 850210076}
+    - target: {fileID: 2045373666960492295, guid: 2825a204000529a4faf41cdf392c806f, type: 3}
+      propertyPath: m_Name
+      value: Game Manager
+      objectReference: {fileID: 0}
+    - target: {fileID: 4493568326062834214, guid: 2825a204000529a4faf41cdf392c806f, type: 3}
+      propertyPath: mainScreen
+      value: 
+      objectReference: {fileID: 101358531}
+    - target: {fileID: 4493568326062834214, guid: 2825a204000529a4faf41cdf392c806f, type: 3}
+      propertyPath: 'screens.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2099284441}
+    - target: {fileID: 4493568326062834214, guid: 2825a204000529a4faf41cdf392c806f, type: 3}
+      propertyPath: 'screens.Array.data[1]'
+      value: 
+      objectReference: {fileID: 1362004605}
+    - target: {fileID: 4493568326062834214, guid: 2825a204000529a4faf41cdf392c806f, type: 3}
+      propertyPath: 'screens.Array.data[2]'
+      value: 
+      objectReference: {fileID: 597672355}
+    - target: {fileID: 5430336416950486088, guid: 2825a204000529a4faf41cdf392c806f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 474.65387
+      objectReference: {fileID: 0}
+    - target: {fileID: 5430336416950486088, guid: 2825a204000529a4faf41cdf392c806f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.00001
+      objectReference: {fileID: 0}
+    - target: {fileID: 5430336416950486088, guid: 2825a204000529a4faf41cdf392c806f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 281.26157
+      objectReference: {fileID: 0}
+    - target: {fileID: 5430336416950486088, guid: 2825a204000529a4faf41cdf392c806f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5430336416950486088, guid: 2825a204000529a4faf41cdf392c806f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5430336416950486088, guid: 2825a204000529a4faf41cdf392c806f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5430336416950486088, guid: 2825a204000529a4faf41cdf392c806f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5430336416950486088, guid: 2825a204000529a4faf41cdf392c806f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5430336416950486088, guid: 2825a204000529a4faf41cdf392c806f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5430336416950486088, guid: 2825a204000529a4faf41cdf392c806f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2825a204000529a4faf41cdf392c806f, type: 3}
 --- !u!23 &8489698208189901958
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -33060,7 +33100,7 @@ SceneRoots:
   - {fileID: 1449169215}
   - {fileID: 870414034}
   - {fileID: 367301576}
-  - {fileID: 1857486448}
+  - {fileID: 6804429411095470192}
   - {fileID: 1251434592}
   - {fileID: 858225261}
   - {fileID: 721036414}

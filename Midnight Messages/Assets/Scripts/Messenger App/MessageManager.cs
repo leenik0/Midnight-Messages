@@ -77,14 +77,14 @@ public class MessageManager : MonoBehaviour
 
         //TODO: add an animation for the typing partner messages
 
-        if(message.messageBody.Contains("(FAILURE)"))
+        if (message.messageBody.Contains("(FAILURE)"))
         {
             message.SetMessageBody("Message Failed to Send");
         }
 
         if (message.messageBody.Contains("(R<0)"))
         {
-            if(relationshipBehavior.getStatus() < 0)
+            if (relationshipBehavior.getStatus() < 0)
             {
                 message.SetMessageBody(message.messageBody.Remove(message.messageBody.IndexOf("(R<0)"), "(R<0)".Length));
                 EndGame();
@@ -97,7 +97,7 @@ public class MessageManager : MonoBehaviour
                 return;
             }
         }
-        
+
         if (message.messageBody.Contains("(END)"))
         {
             message.SetMessageBody(message.messageBody.Remove(message.messageBody.IndexOf("(END)"), "(END)".Length));
@@ -119,10 +119,10 @@ public class MessageManager : MonoBehaviour
             default:
                 Debug.Log("Invalid Message...");
                 return;
-        
+
         }
 
-        
+
         LayoutRebuilder.ForceRebuildLayoutImmediate((RectTransform)scrollContent.transform);
 
         sentMessage.SetMessageProperties(message, align);
@@ -135,7 +135,6 @@ public class MessageManager : MonoBehaviour
 
     }
 
-    
     public void RevealMessages(int index)
     {
         if (index < 0) { index = scrollContent.transform.childCount; }
@@ -156,18 +155,7 @@ public class MessageManager : MonoBehaviour
 
     public void Sleep()
     {
-        if(gameOver) { return; }
-
         RevealMessages(numChildrenWhenExhausted);
-        if(DialogueSelector.Instance)
-            DialogueSelector.Instance.ClearOptions();
-        HourCounter.Instance.Pause();
-        HourCounter.Instance.SetTime(8);
-        exhaustionMeter.adjustExhaustion(-4);
-        relationshipBehavior.alterStatusValue(-2);
-
-        PlayerPrefs.SetInt("relationship", relationshipBehavior.getStatus());
-        PlayerPrefs.SetInt("exhaustion", exhaustionMeter.getStatus());
     }
 
     public void EndGame()
@@ -178,29 +166,4 @@ public class MessageManager : MonoBehaviour
 
         SceneTools.Instance.EndGame();
     }
-
-
-    
-
-
-    void Start()
-    {
-        if(SceneManager.GetActiveScene().buildIndex == 1)
-        {
-            PlayerPrefs.SetInt("relationship", 0);
-            PlayerPrefs.SetInt("exhaustion", 0);
-        }
-
-
-        if (exhaustionMeter && PlayerPrefs.HasKey("exhaustion"))
-        {
-            exhaustionMeter.setExhaustion(PlayerPrefs.GetInt("exhaustion"));
-        }
-
-        if (relationshipBehavior && PlayerPrefs.HasKey("relationship"))
-        {
-            relationshipBehavior.setStatusValue(PlayerPrefs.GetInt("relationship"));
-        }
-    }
-
 }

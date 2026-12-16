@@ -23,13 +23,19 @@ public class AutoVignette : MonoBehaviour
         // grab volume
         if (globalVolume == null)
         {
+            Debug.Log("No Volume Found");
             globalVolume = GetComponent<Volume>();
         }
 
         // get vignette
         if (globalVolume != null && globalVolume.profile.TryGet(out _vignette))
         {
+            Debug.Log("Vignette found");
             _vignette.intensity.overrideState = true;
+            if(_vignette.intensity.overrideState)
+            {
+                Debug.Log("Overridden!");
+            }
         }
         else
         {
@@ -40,7 +46,7 @@ public class AutoVignette : MonoBehaviour
     private void Update()
     {
         if (_vignette == null) return;
-        targetIntensity = exhaustionMeter.getStatus() / 10;
+        targetIntensity = Mathf.Clamp01(exhaustionMeter.getStatus() / 10f);
         //Debug.Log(exhaustionMeter.getStatus());
 
         if (pulseEffect)

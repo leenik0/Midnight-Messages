@@ -28775,7 +28775,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HourCounter
   hour: 21
-  secondsPerHour: 60
+  secondsPerHour: 5
   clockText: {fileID: 1827729435}
   exhaustionMeter: {fileID: 11400000, guid: 0a2a90d86cc8e7943b1bb8d6572375c4, type: 2}
   sleepButton: {fileID: 0}

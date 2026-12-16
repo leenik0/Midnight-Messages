@@ -5,6 +5,7 @@ public class ButtonBehavior : MonoBehaviour
     //public GameObject homeScreen;
     //public GameObject messengerApp;
 
+    [Tooltip("Order of apps on screen!!!")]
     public GameObject[] screens;
     public GameObject mainScreen;
     public void GoHome()
@@ -14,11 +15,11 @@ public class ButtonBehavior : MonoBehaviour
 
         mainScreen.SetActive(true);
 
-        for(int i = 0; i < screens.Length; ++i)
+        for (int i = 0; i < screens.Length; ++i)
         {
             screens[i].SetActive(false);
         }
-        
+
         Debug.Log("Switched to Home Screen");
     }
 

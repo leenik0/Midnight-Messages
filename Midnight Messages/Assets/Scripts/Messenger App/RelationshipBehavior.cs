@@ -1,4 +1,3 @@
-using UnityEditor.AdaptivePerformance.Editor;
 using UnityEngine;
 
 [CreateAssetMenu(menuName = "Game Data/Relationship Meter")]

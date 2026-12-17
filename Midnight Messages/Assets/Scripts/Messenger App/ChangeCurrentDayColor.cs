@@ -23,6 +23,8 @@ public class ChangeCurrentDayColor : MonoBehaviour
 
     void UpdateTextColor(CalendarDay day, Calendar calendar)
     {
+        if(day == null) { return; }
+
         TextMeshProUGUI text = day.dayText;
         if (day.day == calendar.currentDay)
         {
@@ -36,6 +38,8 @@ public class ChangeCurrentDayColor : MonoBehaviour
     }
     void UpdateEventCircle(CalendarDay day)
     {
+        if(day == null) { return; }
+
         if (day.events.Count > 0)
         {
             day.eventCircle.SetActive(true);

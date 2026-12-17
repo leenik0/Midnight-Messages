@@ -164,6 +164,8 @@ public class MessageManager : MonoBehaviour
         PlayerPrefs.SetInt("relationship", relationshipBehavior.getStatus());
         PlayerPrefs.SetInt("exhaustion", exhaustionMeter.getStatus());
 
+        HourCounter.Instance.SetSleepButtonActive(false);
+
         SceneTools.Instance.EndGame();
     }
 }

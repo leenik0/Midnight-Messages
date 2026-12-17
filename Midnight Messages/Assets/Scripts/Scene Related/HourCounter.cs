@@ -51,10 +51,10 @@ public class HourCounter : MonoBehaviour
 
     void Update()
     {
-        if (sleepButton && (0 <= hour && hour <= 21) && sleepButton.activeSelf == false)
-        {
-            sleepButton.SetActive(true);
-        }
+        //if (sleepButton && (0 <= hour && hour <= 21) && sleepButton.activeSelf == false)
+        //{
+        //    sleepButton.SetActive(true);
+        //}
 
         if (isPlaying == false) { return; }
 
@@ -122,5 +122,13 @@ public class HourCounter : MonoBehaviour
 
         PlayerPrefs.SetInt("relationship", relationshipBehavior.getStatus());
         PlayerPrefs.SetInt("exhaustion", exhaustionMeter.getStatus());
+    }
+
+    public void SetSleepButtonActive(bool active)
+    {
+        if(sleepButton)
+        {
+            sleepButton.SetActive(active);
+        }
     }
 }
